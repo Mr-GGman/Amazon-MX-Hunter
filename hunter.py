@@ -4,7 +4,7 @@ from urllib.parse import urlparse
 import requests
 from bs4 import BeautifulSoup
 BASE='https://www.amazon.com.mx'; NOW=dt.datetime.now(dt.timezone.utc); DAY=NOW.date().isoformat(); start=time.monotonic(); deadline=start+220
-path=Path('history.json'); state=json.loads(path.read_text()) if path.exists() else {}; cfg=json.loads(Path('config.json').read_text()); meta=state.setdefault('_meta',{}); pending=meta.setdefault('pending',{}); session=requests.Session(); session.headers['User-Agent']='AmazonMXHunter/2.0 (personal price monitor)'; blocked=False; errors=0; last_request=0
+path=Path('history.json'); state=json.loads(path.read_text()) if path.exists() else {}; cfg=json.loads(Path('config.json').read_text()); meta=state.setdefault('_meta',{}); pending=meta.setdefault('pending',{}); session=requests.Session(); session.headers['User-Agent']='AmazonMXHunter/2.1 (personal price monitor)'; blocked=False; errors=0; last_request=0
 
 def save():
  tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)); tmp.replace(path)
@@ -41,32 +41,37 @@ def product(asin):
  if not s:return None
  title=s.select_one('#productTitle'); p=price(s,'#corePrice_feature_div .a-price:not(.a-text-price) .a-offscreen, #corePriceDisplay_desktop_feature_div .a-price:not(.a-text-price) .a-offscreen'); ref=price(s,'#corePriceDisplay_desktop_feature_div .a-text-price .a-offscreen, #corePrice_feature_div .a-text-price .a-offscreen'); avail=s.select_one('#availability'); a=avail.get_text(' ',strip=True).lower() if avail else ''
  if not title or not p or any(x in a for x in ['no disponible','agotado','no está disponible']):return None
- return title.get_text(' ',strip=True),p,ref
+ deal_nodes=s.select('#corePriceDisplay_desktop_feature_div, #corePrice_feature_div, #dealBadge, #dealBadge_feature_div, #dealCountdown, #dealCountdown_feature_div')
+ lightning=any(re.search(r'oferta\s+rel[aá]mpago|lightning\s+deal', n.get_text(' ',strip=True), re.I) for n in deal_nodes)
+ return title.get_text(' ',strip=True),p,ref,lightning
 
 def main():
  if time.time()<meta.get('cooldown_until',0):print('Pausa por restricción activa');return
- sources=cfg['sources']; cursor=meta.get('cursor',0); discovered=0; analyzed=0; alerts=0; attempted=0; new=0
+ regular=cfg['sources']; cursor=meta.get('cursor',0); lightning_sources=cfg.get('lightning_sources',[]); sources=lightning_sources+regular[cursor%len(regular):]+regular[:cursor%len(regular)]; priority=set(); discovered=0; analyzed=0; alerts=0; attempted=0; new=0
  tracked={x['asin']:x for x in cfg.get('watchlist',[]) if re.fullmatch('[A-Z0-9]{10}',x['asin'])}
  # Rotate sources, reserving most of the time for product checks.
  for i in range(len(sources)):
   if time.monotonic()-start>55 or blocked:break
-  idx=(cursor+i)%len(sources); s=fetch(sources[idx]); meta['cursor']=(idx+1)%len(sources)
+  idx=i; s=fetch(sources[idx]);
+  if idx>=len(lightning_sources):meta['cursor']=(cursor+idx-len(lightning_sources)+1)%len(regular)
   if not s:continue
   for a in s.select('a[href]'):
    m=re.search(r'/(?:dp|gp/product)/([A-Z0-9]{10})(?:[/?]|$)',a['href'])
+   if m and sources[idx] in lightning_sources:priority.add(m[1])
    if m and m[1] not in pending and m[1] not in state:pending[m[1]]=0;discovered+=1
    elif m and m[1] in state:pending.setdefault(m[1],0)
  for asin in tracked:pending.setdefault(asin,0)
  # Known products remain eligible, but are revisited after new products.
  for asin in state:
   if re.fullmatch('[A-Z0-9]{10}',asin):pending.setdefault(asin,0)
- ids=sorted(pending,key=lambda a:(a not in tracked,a in state,pending[a],state.get(a,{}).get('last_checked',0)))
+ ids=sorted(pending,key=lambda a:(a not in priority,a not in tracked,a in state,pending[a],state.get(a,{}).get('last_checked',0)))
  for asin in ids:
   if blocked or time.monotonic()+25>=deadline:break
   if time.time()-pending[asin]<900:continue
   attempted+=1; result=product(asin); pending[asin]=time.time()
   if not result:continue
-  analyzed+=1; new+=asin not in state; title,p,ref=result; item=state.setdefault(asin,{'days':{},'last_alert':None}); days={k:v for k,v in item['days'].items() if k>=(NOW-dt.timedelta(days=90)).date().isoformat()}; prev=[v for k,v in days.items() if k<DAY and k>=(NOW-dt.timedelta(days=30)).date().isoformat()]; baseline=statistics.median(prev) if len(prev)>=7 else None; historical=(1-p/baseline)*100 if baseline else None; advertised=(1-p/ref)*100 if ref and ref>p else 0; target=tracked.get(asin,{}).get('target'); threshold=cfg['min_discount']; kind='Posible anomalía de precio' if historical is not None and historical>=80 else 'Descuento histórico' if historical is not None and historical>=threshold else 'Precio objetivo alcanzado' if target is not None and p<=target else 'Oferta anunciada (sin validar)' if advertised>=threshold else None
+  analyzed+=1; new+=asin not in state; title,p,ref,lightning=result; item=state.setdefault(asin,{'days':{},'last_alert':None}); days={k:v for k,v in item['days'].items() if k>=(NOW-dt.timedelta(days=90)).date().isoformat()}; prev=[v for k,v in days.items() if k<DAY and k>=(NOW-dt.timedelta(days=30)).date().isoformat()]; baseline=statistics.median(prev) if len(prev)>=7 else None; historical=(1-p/baseline)*100 if baseline else None; advertised=(1-p/ref)*100 if ref and ref>p else 0; target=tracked.get(asin,{}).get('target'); threshold=cfg['min_discount']; kind='Posible anomalía de precio' if historical is not None and historical>=80 else 'Descuento histórico' if historical is not None and historical>=threshold else 'Precio objetivo alcanzado' if target is not None and p<=target else 'Oferta anunciada (sin validar)' if advertised>=threshold else None
+  if lightning and advertised>=threshold:kind='Oferta relámpago anunciada (sin validar)'
   days[DAY]=min(days.get(DAY,p),p);item.update(days=days,title=title,price=p,last_seen=DAY,last_checked=time.time())
   if kind:
    key=f'{kind}:{p:.2f}'; sent=item.setdefault('sent',{}); sent={k:v for k,v in sent.items() if time.time()-v<86400*30};item['sent']=sent

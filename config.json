@@ -6,5 +6,8 @@
     "https://www.amazon.com.mx/gp/new-releases",
     "https://www.amazon.com.mx/gp/movers-and-shakers"
   ],
-  "watchlist": []
+  "watchlist": [],
+  "lightning_sources": [
+    "https://www.amazon.com.mx/gp/goldbox?dealType=LIGHTNING_DEAL"
+  ]
 }
