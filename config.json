@@ -1,1 +1,10 @@
-{"min_discount":50,"max_discovered":15,"sources":["https://www.amazon.com.mx/gp/goldbox"],"watchlist":[]}
+{
+  "min_discount": 50,
+  "sources": [
+    "https://www.amazon.com.mx/gp/goldbox",
+    "https://www.amazon.com.mx/gp/bestsellers",
+    "https://www.amazon.com.mx/gp/new-releases",
+    "https://www.amazon.com.mx/gp/movers-and-shakers"
+  ],
+  "watchlist": []
+}
