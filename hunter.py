@@ -4,14 +4,20 @@ from urllib.parse import urlparse
 import requests
 from bs4 import BeautifulSoup
 BASE='https://www.amazon.com.mx'; NOW=dt.datetime.now(dt.timezone.utc); DAY=NOW.date().isoformat(); start=time.monotonic(); deadline=start+220
-path=Path('history.json'); state=json.loads(path.read_text()) if path.exists() else {}; cfg=json.loads(Path('config.json').read_text()); meta=state.setdefault('_meta',{}); pending=meta.setdefault('pending',{}); session=requests.Session(); session.headers['User-Agent']='AmazonMXHunter/2.1 (personal price monitor)'; blocked=False; errors=0; last_request=0
+path=Path('history.json'); state=json.loads(path.read_text()) if path.exists() else {}; cfg=json.loads(Path('config.json').read_text()); meta=state.setdefault('_meta',{}); pending=meta.setdefault('pending',{}); session=requests.Session(); session.headers['User-Agent']='AmazonMXHunter/2.2 (personal price monitor)'; blocked=False; errors=0; last_request=0
 
 def save():
  tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)); tmp.replace(path)
 
-def notify(msg):
+def notify(msg, image=None):
  token=os.environ.get('TELEGRAM_BOT_TOKEN'); chat=os.environ.get('TELEGRAM_CHAT_ID')
  if not token or not chat:return False
+ if image and len(msg)<=1024:
+  try:
+   r=requests.post(f'https://api.telegram.org/bot{token}/sendPhoto',json={'chat_id':chat,'photo':image,'caption':msg},timeout=8)
+   if r.ok and r.json().get('ok'):return True
+  except (requests.RequestException,ValueError):pass
+  print('Imagen no disponible en Telegram; se intenta alerta de texto.')
  try:
   r=requests.post(f'https://api.telegram.org/bot{token}/sendMessage',json={'chat_id':chat,'text':msg[:4000],'disable_web_page_preview':True},timeout=8); return r.ok and r.json().get('ok',False)
  except (requests.RequestException,ValueError):return False
@@ -43,7 +49,19 @@ def product(asin):
  if not title or not p or any(x in a for x in ['no disponible','agotado','no está disponible']):return None
  deal_nodes=s.select('#corePriceDisplay_desktop_feature_div, #corePrice_feature_div, #dealBadge, #dealBadge_feature_div, #dealCountdown, #dealCountdown_feature_div')
  lightning=any(re.search(r'oferta\s+rel[aá]mpago|lightning\s+deal', n.get_text(' ',strip=True), re.I) for n in deal_nodes)
- return title.get_text(' ',strip=True),p,ref,lightning
+ image=None
+ img=s.select_one('#landingImage, #imgBlkFront, #ebooksImgBlkFront')
+ if img:
+  candidates=[img.get('data-old-hires'),img.get('src')]
+  try:
+   dynamic=json.loads(img.get('data-a-dynamic-image','{}')); candidates.extend(sorted(dynamic,key=lambda u:dynamic[u][0]*dynamic[u][1],reverse=True))
+  except (ValueError,TypeError,IndexError,KeyError):pass
+  for url in candidates:
+   if not isinstance(url,str):continue
+   parsed=urlparse(url); host=parsed.hostname or ''
+   if parsed.scheme=='https' and (host.endswith('.media-amazon.com') or host.endswith('.ssl-images-amazon.com')):
+    image=url;break
+ return title.get_text(' ',strip=True),p,ref,lightning,image
 
 def main():
  if time.time()<meta.get('cooldown_until',0):print('Pausa por restricción activa');return
@@ -70,14 +88,14 @@ def main():
   if time.time()-pending[asin]<900:continue
   attempted+=1; result=product(asin); pending[asin]=time.time()
   if not result:continue
-  analyzed+=1; new+=asin not in state; title,p,ref,lightning=result; item=state.setdefault(asin,{'days':{},'last_alert':None}); days={k:v for k,v in item['days'].items() if k>=(NOW-dt.timedelta(days=90)).date().isoformat()}; prev=[v for k,v in days.items() if k<DAY and k>=(NOW-dt.timedelta(days=30)).date().isoformat()]; baseline=statistics.median(prev) if len(prev)>=7 else None; historical=(1-p/baseline)*100 if baseline else None; advertised=(1-p/ref)*100 if ref and ref>p else 0; target=tracked.get(asin,{}).get('target'); threshold=cfg['min_discount']; kind='Posible anomalía de precio' if historical is not None and historical>=80 else 'Descuento histórico' if historical is not None and historical>=threshold else 'Precio objetivo alcanzado' if target is not None and p<=target else 'Oferta anunciada (sin validar)' if advertised>=threshold else None
+  analyzed+=1; new+=asin not in state; title,p,ref,lightning,image=result; item=state.setdefault(asin,{'days':{},'last_alert':None}); days={k:v for k,v in item['days'].items() if k>=(NOW-dt.timedelta(days=90)).date().isoformat()}; prev=[v for k,v in days.items() if k<DAY and k>=(NOW-dt.timedelta(days=30)).date().isoformat()]; baseline=statistics.median(prev) if len(prev)>=7 else None; historical=(1-p/baseline)*100 if baseline else None; advertised=(1-p/ref)*100 if ref and ref>p else 0; target=tracked.get(asin,{}).get('target'); threshold=cfg['min_discount']; kind='Posible anomalía de precio' if historical is not None and historical>=80 else 'Descuento histórico' if historical is not None and historical>=threshold else 'Precio objetivo alcanzado' if target is not None and p<=target else 'Oferta anunciada (sin validar)' if advertised>=threshold else None
   if lightning and advertised>=threshold:kind='Oferta relámpago anunciada (sin validar)'
   days[DAY]=min(days.get(DAY,p),p);item.update(days=days,title=title,price=p,last_seen=DAY,last_checked=time.time())
   if kind:
    key=f'{kind}:{p:.2f}'; sent=item.setdefault('sent',{}); sent={k:v for k,v in sent.items() if time.time()-v<86400*30};item['sent']=sent
    if key not in sent and item.get('last_alert')!=key:
-    msg=f'{kind}\n{title}\nPrecio mostrado: ${p:,.2f} MXN\nDescuento anunciado: {advertised:.1f}%\n'+(f'Caída histórica: {historical:.1f}%\n' if historical is not None else 'Historial insuficiente\n')+f'{BASE}/dp/{asin}\nVerifica contado, variante, vendedor y disponibilidad.'
-    if notify(msg):sent[key]=time.time();item['last_alert']=key;alerts+=1
+    msg=f'{kind}\n{title[:350]}\n'+(f'Precio de referencia: ${ref:,.2f} MXN\n' if ref and ref>p else '')+f'Precio mostrado: ${p:,.2f} MXN\nDescuento anunciado: {advertised:.1f}%\n'+(f'Caída histórica: {historical:.1f}%\n' if historical is not None else 'Historial insuficiente\n')+f'{BASE}/dp/{asin}\nVerifica contado, variante, vendedor y disponibilidad.'
+    if notify(msg,image):sent[key]=time.time();item['last_alert']=key;alerts+=1
   save()
  report=f'Amazon MX Hunter\nDescubiertos nuevos: {discovered}\nConsultados: {attempted}\nPrecios leídos: {analyzed}\nNuevos analizados: {new}\nAlertas enviadas: {alerts}\nPendientes nuevos: {sum(a not in state for a in pending)}\nErrores HTTP/red: {errors}'
  print(report); meta['last_report']=report

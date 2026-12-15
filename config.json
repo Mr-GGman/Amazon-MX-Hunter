@@ -1,5 +1,5 @@
 {
-  "min_discount": 50,
+  "min_discount": 35,
   "sources": [
     "https://www.amazon.com.mx/gp/goldbox",
     "https://www.amazon.com.mx/gp/bestsellers",
