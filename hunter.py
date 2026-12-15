@@ -1,25 +1,26 @@
-import os,json,re,time,statistics,datetime as dt
+import os,json,re,time,statistics,html,datetime as dt
 from pathlib import Path
 from urllib.parse import urlparse
 import requests
 from bs4 import BeautifulSoup
 BASE='https://www.amazon.com.mx'; NOW=dt.datetime.now(dt.timezone.utc); DAY=NOW.date().isoformat(); start=time.monotonic(); deadline=start+220
-path=Path('history.json'); state=json.loads(path.read_text()) if path.exists() else {}; cfg=json.loads(Path('config.json').read_text()); meta=state.setdefault('_meta',{}); pending=meta.setdefault('pending',{}); session=requests.Session(); session.headers['User-Agent']='AmazonMXHunter/2.2 (personal price monitor)'; blocked=False; errors=0; last_request=0
+path=Path('history.json'); state=json.loads(path.read_text()) if path.exists() else {}; cfg=json.loads(Path('config.json').read_text()); meta=state.setdefault('_meta',{}); pending=meta.setdefault('pending',{}); session=requests.Session(); session.headers['User-Agent']='AmazonMXHunter/2.3 (personal price monitor)'; blocked=False; errors=0; last_request=0
 
 def save():
  tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)); tmp.replace(path)
 
-def notify(msg, image=None):
+def notify(msg, image=None, formatted=False):
+ options={'parse_mode':'HTML'} if formatted else {}
  token=os.environ.get('TELEGRAM_BOT_TOKEN'); chat=os.environ.get('TELEGRAM_CHAT_ID')
  if not token or not chat:return False
  if image and len(msg)<=1024:
   try:
-   r=requests.post(f'https://api.telegram.org/bot{token}/sendPhoto',json={'chat_id':chat,'photo':image,'caption':msg},timeout=8)
+   r=requests.post(f'https://api.telegram.org/bot{token}/sendPhoto',json={'chat_id':chat,'photo':image,'caption':msg,**options},timeout=8)
    if r.ok and r.json().get('ok'):return True
   except (requests.RequestException,ValueError):pass
   print('Imagen no disponible en Telegram; se intenta alerta de texto.')
  try:
-  r=requests.post(f'https://api.telegram.org/bot{token}/sendMessage',json={'chat_id':chat,'text':msg[:4000],'disable_web_page_preview':True},timeout=8); return r.ok and r.json().get('ok',False)
+  r=requests.post(f'https://api.telegram.org/bot{token}/sendMessage',json={'chat_id':chat,'text':msg[:4000],'disable_web_page_preview':True,**options},timeout=8); return r.ok and r.json().get('ok',False)
  except (requests.RequestException,ValueError):return False
 
 def fetch(url):
@@ -94,8 +95,22 @@ def main():
   if kind:
    key=f'{kind}:{p:.2f}'; sent=item.setdefault('sent',{}); sent={k:v for k,v in sent.items() if time.time()-v<86400*30};item['sent']=sent
    if key not in sent and item.get('last_alert')!=key:
-    msg=f'{kind}\n{title[:350]}\n'+(f'Precio de referencia: ${ref:,.2f} MXN\n' if ref and ref>p else '')+f'Precio mostrado: ${p:,.2f} MXN\nDescuento anunciado: {advertised:.1f}%\n'+(f'Caída histórica: {historical:.1f}%\n' if historical is not None else 'Historial insuficiente\n')+f'{BASE}/dp/{asin}\nVerifica contado, variante, vendedor y disponibilidad.'
-    if notify(msg,image):sent[key]=time.time();item['last_alert']=key;alerts+=1
+    comparison=baseline if kind in ('Posible anomalía de precio','Descuento histórico') else ref
+    discount=(1-p/comparison)*100 if comparison and comparison>p else None
+    lowest=min(days.values()); old_prices=list(prev)
+    record=bool(old_prices) and p<min(old_prices)
+    headline='⚡ OFERTA RELÁMPAGO' if lightning else '🔥 '+kind.upper()
+    if record:headline+=' — NUEVO MÍNIMO REGISTRADO'
+    short=title[:180]; description=short.split(',')[0][:100]
+    url=f'{BASE}/dp/{asin}'
+    msg=f'<b>{html.escape(headline)}</b>\n\n{html.escape(description)}\n\n<b>Amazon:</b> {html.escape(short)}\n\n🔗 <a href="{url}">Ver oferta</a>\n\n🔥 <b>Ahora: ${p:,.2f} MXN'+(f' (-{discount:.1f}%)' if discount is not None else '')+'</b>'
+    if discount is not None:
+     label='Referencia histórica' if comparison==baseline and kind in ('Posible anomalía de precio','Descuento histórico') else 'Antes (referencia anunciada)'
+     msg+=f'\n{label}: ${comparison:,.2f}\n💰 Ahorro: ${comparison-p:,.2f}'
+    msg+=f'\n\n📉 Precio más bajo registrado (90 días): ${lowest:,.2f}'
+    if not old_prices:msg+=' (historial inicial)'
+    msg+='\nVerifica precio final y disponibilidad.'
+    if notify(msg,image,formatted=True):sent[key]=time.time();item['last_alert']=key;alerts+=1
   save()
  report=f'Amazon MX Hunter\nDescubiertos nuevos: {discovered}\nConsultados: {attempted}\nPrecios leídos: {analyzed}\nNuevos analizados: {new}\nAlertas enviadas: {alerts}\nPendientes nuevos: {sum(a not in state for a in pending)}\nErrores HTTP/red: {errors}'
  print(report); meta['last_report']=report
