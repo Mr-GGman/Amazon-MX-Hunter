@@ -2,7 +2,7 @@ name: Amazon MX Hunter
 
 on:
   schedule:
-    - cron: '2,22,42 * * * *'
+    - cron: '2,17,32,47 * * * *'
   workflow_dispatch:
 
 permissions:
