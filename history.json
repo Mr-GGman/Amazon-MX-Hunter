@@ -120,23 +120,23 @@
       "B0FXYDLXXG": 1797312668.1108193,
       "B0CYQK3R12": 1797312671.4276516,
       "B0F2TQBG6T": 1797312674.3548713,
-      "B01LZU0GYY": 1797312530.4087071,
-      "6072128947": 1797312533.2087328,
-      "B09V6W8RX4": 1797312536.1706786,
-      "B0FLYF8DDH": 1797312539.3965867,
+      "B01LZU0GYY": 1797318963.3192272,
+      "6072128947": 1797318966.052067,
+      "B09V6W8RX4": 1797318968.9713452,
+      "B0FLYF8DDH": 1797318972.2319188,
       "B0GXB2NJF5": 1797312677.186091,
       "B0DQR69SL4": 1797312680.2799106,
-      "B099PVWH1F": 1797312542.3404913,
-      "B0GX7XWK5W": 1797306828.091049,
-      "B0CBD62B3N": 1797306831.182713,
-      "B0DSP8J476": 1797306834.3749824,
-      "B0F2T4FK96": 1797306837.2813802,
-      "B0FJ2ZPT8S": 1797306840.3066688,
-      "B0GVY6LD5F": 1797306843.1788855,
-      "B0HQB2QSMW": 1797306846.1267822,
-      "B0H152H3HY": 1797306849.2130096,
-      "B0DH7PZT47": 1797306852.1315036,
-      "B0F8QY6GPR": 1797306855.257116,
+      "B099PVWH1F": 1797318975.1105175,
+      "B0GX7XWK5W": 1797319008.0276647,
+      "B0CBD62B3N": 1797319011.0195773,
+      "B0DSP8J476": 1797319014.173065,
+      "B0F2T4FK96": 1797319017.0238738,
+      "B0FJ2ZPT8S": 1797319020.1916587,
+      "B0GVY6LD5F": 1797319023.001018,
+      "B0HQB2QSMW": 1797319025.9616475,
+      "B0H152H3HY": 1797319029.0785897,
+      "B0DH7PZT47": 1797319032.0280352,
+      "B0F8QY6GPR": 1797319035.1725698,
       "B0C7GW9F88": 1797306858.1696162,
       "B000P22TIY": 1797306861.2194254,
       "B07C5XD33D": 1797306864.347636,
@@ -144,10 +144,10 @@
       "B0FJM7D7DN": 1797306870.140176,
       "B09Y9KJ16N": 1797306873.253565,
       "B0CTD4KGZC": 1797306876.5975313,
-      "B0CJ99ZNF4": 1797312545.3081777,
-      "B0DB1X117H": 1797312548.4704576,
-      "B0H6LH4F8P": 1797312551.2653928,
-      "B0CVVTMWH3": 1797312554.2198546,
+      "B0CJ99ZNF4": 1797318978.0831187,
+      "B0DB1X117H": 1797318981.3028195,
+      "B0H6LH4F8P": 1797318984.0211513,
+      "B0CVVTMWH3": 1797318987.0998752,
       "B097YV2YT9": 1797306879.071098,
       "B0BFWMR5W1": 1797306882.0448675,
       "B0FFTLNC5S": 1797306885.24272,
@@ -164,7 +164,7 @@
       "B092LJJYDQ": 1797306918.2820363,
       "B07SKDTP38": 1797306921.1324675,
       "B0BNH7PJLW": 1797306924.167964,
-      "B0D18MP3ZR": 1797312557.118998,
+      "B0D18MP3ZR": 1797318989.8954492,
       "B0CW1PPZ6X": 1797306927.1021242,
       "B09JRR419R": 1797306930.019673,
       "B0CWLS6F77": 1797306933.2997591,
@@ -180,18 +180,18 @@
       "B0HKXCGHWS": 1797306963.0349207,
       "B0FPMGZ18H": 1797306966.291222,
       "B0F3J8RY35": 1797312575.39631,
-      "B0HR8W8KRH": 1797312560.1110995,
+      "B0HR8W8KRH": 1797318992.8788424,
       "B0HR92GKCZ": 1797312578.1854777,
       "B0HRZ9CKVB": 1797312581.16186,
       "B0HRZ9BDP1": 1797312584.1589532,
-      "B0HTBNNTX1": 1797312563.0088332,
-      "B0HQHZGVCZ": 1797312566.0437582,
+      "B0HTBNNTX1": 1797318995.808772,
+      "B0HQHZGVCZ": 1797318998.9069135,
       "B0HR1FBV5S": 1797312587.1205897,
       "B0HPY7T5FY": 1797312590.2209089,
       "B0HGQTLNNS": 1797312593.2416978,
       "B0HTPQZF52": 1797312596.1081557,
       "B0HTYHB7Z4": 1797312599.3355665,
-      "B0HKJWWYN5": 1797312569.1591206,
+      "B0HKJWWYN5": 1797319002.0275261,
       "B0HD8THRRT": 1797312602.2875469,
       "B0HN2YMSFK": 1797312605.233042,
       "B0HF6L9QSJ": 1797312608.1222131,
@@ -209,21 +209,50 @@
       "B0HKL7PZPY": 1797312644.21633,
       "B0HRGWD2DZ": 1797312647.1434891,
       "B0H9SZBQVQ": 1797312650.1511579,
-      "B0HMFNV5Y6": 1797312572.3261254,
+      "B0HMFNV5Y6": 1797319004.8803596,
       "B0DB1753RZ": 1797312683.2298706,
       "B09YTKF84G": 1797312500.286658,
       "B0CLQ6XKDV": 1797312503.285387,
-      "B096G34R6P": 1797312506.1557102,
-      "0500294615": 1797312509.187317,
-      "B0HNS78XH1": 1797312512.1636539,
-      "B0HRQ3V6TV": 1797312515.208359,
-      "B0H3DXWKZD": 1797312518.2941954,
-      "B0HKHN9CSV": 1797312521.274293,
-      "B0HBW4W3QY": 1797312524.1918619,
-      "B0HR94C1H8": 1797312527.2077954
+      "B096G34R6P": 1797318939.0268748,
+      "0500294615": 1797318942.0575275,
+      "B0HNS78XH1": 1797318944.9238257,
+      "B0HRQ3V6TV": 1797318948.0339777,
+      "B0H3DXWKZD": 1797318950.9060805,
+      "B0HKHN9CSV": 1797318953.9072604,
+      "B0HBW4W3QY": 1797318957.0152416,
+      "B0HR94C1H8": 1797318959.9227185,
+      "B0FLYGRDKW": 1797318852.1780026,
+      "B0CMFHGJ5Q": 1797318854.955995,
+      "B09B94RL1R": 1797318858.061253,
+      "B07J3ZQZFN": 1797318861.0442808,
+      "B0FZN79QDP": 1797318864.0305405,
+      "B0FSSKYJ37": 1797318867.1857502,
+      "B0D634BYLV": 1797318870.2674687,
+      "B0DWNMXKXF": 1797318873.1378276,
+      "B0FHPM1CZ1": 1797318875.8558712,
+      "B0G5Q57LLW": 1797318878.9790516,
+      "B0DT9MMZTL": 1797318882.1536372,
+      "B0CMJRHFZL": 1797318885.1091645,
+      "B0DHLSJD87": 1797318887.989879,
+      "B0GQ33SWXZ": 1797318891.0338228,
+      "B0B33PXPJT": 1797318894.0808117,
+      "B0GLVGDX7C": 1797318897.2964,
+      "B071JYV6M9": 1797318900.135248,
+      "B0DMXBBK36": 1797318903.1984181,
+      "B0H3CLS9C3": 1797318905.979793,
+      "B00006IEEV": 1797318909.146864,
+      "B0FW4VVPQC": 1797318912.0368526,
+      "B08DXRDBTF": 1797318915.0408607,
+      "B0DJ1BDL1P": 1797318918.1995711,
+      "B018MSDG84": 1797318921.0573804,
+      "B00AIYDP2S": 1797318924.0664055,
+      "B0DF3NJT61": 1797318927.2005448,
+      "B0DZHBST67": 1797318930.0892863,
+      "B0B8BZRTYY": 1797318933.5370255,
+      "B0F21VW31Y": 1797318936.0247016
     },
     "cursor": 0,
-    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 10\nConsultados: 62\nPrecios leídos: 36\nNuevos analizados: 2\nAlertas enviadas: 0\nPendientes nuevos: 23\nErrores HTTP/red: 0",
+    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 29\nConsultados: 62\nPrecios leídos: 33\nNuevos analizados: 23\nAlertas enviadas: 3\nPendientes nuevos: 29\nErrores HTTP/red: 0",
     "last_report_sent": 1797300069.1602013
   },
   "B0GX7XWK5W": {
@@ -234,7 +263,7 @@
     "title": "Shark BreatheClear Compact Pro Purificador de aire inteligente, HP062SD",
     "price": 3693.9,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306828.0910838
+    "last_checked": 1797319008.0276906
   },
   "B0CBD62B3N": {
     "days": {
@@ -244,7 +273,7 @@
     "title": "Shimy Silla para bebé Periquera 5 en 1 con Bandeja y Altura Ajustable",
     "price": 999.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306831.182742
+    "last_checked": 1797319011.0196016
   },
   "B0DSP8J476": {
     "days": {
@@ -254,7 +283,7 @@
     "title": "roborock Qrevo S5V Robot Aspirador, 12.000Pa de Succión, Doble Cepillo Anti Enredos, Evitación Inteligente de Obstáculos, Doble Mopa Giratoria Elevable, Auto Vaciado y Rellenado (Negro)",
     "price": 12599.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306834.3750122
+    "last_checked": 1797319014.1730864
   },
   "B0F2T4FK96": {
     "days": {
@@ -264,7 +293,7 @@
     "title": "metapen A8-V4 Nuevo Lápiz para iPad 2018-2026, Carga Rápida 2X con USB-C",
     "price": 319.99,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306837.2814083
+    "last_checked": 1797319017.0239005
   },
   "B0FJ2ZPT8S": {
     "days": {
@@ -274,7 +303,7 @@
     "title": "Oster Cafetera Espresso Perfect Brew, Molinillo, 30 Configuraciones",
     "price": 6599.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306840.306699
+    "last_checked": 1797319020.1916819
   },
   "B0GVY6LD5F": {
     "days": {
@@ -284,7 +313,7 @@
     "title": "Estación de energía portátil DJI Power 2000, Batería LFP de 2048 Wh",
     "price": 22399.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306843.1789124
+    "last_checked": 1797319023.0010407
   },
   "B0HQB2QSMW": {
     "days": {
@@ -294,7 +323,7 @@
     "title": "Samsung Televisión Pantalla 75 Pulgadas Smart TV Mini LED 4K UHD UN75M70HAF",
     "price": 11799.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306846.1268103
+    "last_checked": 1797319025.9616694
   },
   "B0H152H3HY": {
     "days": {
@@ -304,7 +333,7 @@
     "title": "Momcozy M9 Extractor de Leche Eléctrico, 2 Piezas",
     "price": 4319.99,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306849.2130363
+    "last_checked": 1797319029.078611
   },
   "B0DH7PZT47": {
     "days": {
@@ -314,7 +343,7 @@
     "title": "Victorinox Travel Essentials City Pouch, Bandolera con proteccion RFID, Color Negro",
     "price": 955.42,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306852.1315324
+    "last_checked": 1797319032.0280588
   },
   "B0F8QY6GPR": {
     "days": {
@@ -324,7 +353,7 @@
     "title": "Garmin® Forerunner® 570, 42 mm, Reloj Inteligente avanzado con GPS para Correr y triatlón, visualización AMOLED, características de Entrenamiento y recuperación, Whitestone/Cloud Blue",
     "price": 8437.15,
     "last_seen": "2026-12-15",
-    "last_checked": 1797306855.2571433
+    "last_checked": 1797319035.1725924
   },
   "B0C7GW9F88": {
     "days": {
@@ -987,5 +1016,244 @@
     "price": 13660.03,
     "last_seen": "2026-12-15",
     "last_checked": 1797312503.2853963
+  },
+  "B0CMFHGJ5Q": {
+    "days": {
+      "2026-12-15": 3529.0
+    },
+    "last_alert": null,
+    "title": "AVERA Calefactor eléctrico Chimenea 32 in 81 cm Cobertura 30 m2 CAL0532",
+    "price": 3529.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318854.956007
+  },
+  "B09B94RL1R": {
+    "days": {
+      "2026-12-15": 799.0
+    },
+    "last_alert": "Oferta anunciada (sin validar):799.00",
+    "title": "Amazon Echo Dot (5.ª generación), bocina Alexa con sonido vibrante, ideal para recámaras, comedores y oficinas (blanco), con el Acceso Anticipado de Alexa+",
+    "price": 799.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318858.0612617,
+    "sent": {
+      "Oferta anunciada (sin validar):799.00": 1797318858.4947143
+    }
+  },
+  "B07J3ZQZFN": {
+    "days": {
+      "2026-12-15": 2799.0
+    },
+    "last_alert": null,
+    "title": "70mai T800E Dashcam para Auto 4K+1080P+1080P de 3 Canales, GPS, Wi-Fi 6",
+    "price": 2799.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318861.0442896
+  },
+  "B0FZN79QDP": {
+    "days": {
+      "2026-12-15": 15299.0
+    },
+    "last_alert": null,
+    "title": "Dyson Piston Animal V16 Aspiradora inalámbrica - con Nuevo Cabezal cónico Antienredos, Aun mas Potente, para Todo Tipo de Pisos. Filtracion HEPA",
+    "price": 15299.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318864.0305486
+  },
+  "B0FSSKYJ37": {
+    "days": {
+      "2026-12-15": 250.0
+    },
+    "last_alert": null,
+    "title": "mixsoon Bean Sun Serum – FPS 50+ PA++++, Protector Solar tipo sérum 50 ml",
+    "price": 250.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318867.185759
+  },
+  "B0D634BYLV": {
+    "days": {
+      "2026-12-15": 943.91
+    },
+    "last_alert": "Oferta anunciada (sin validar):943.91",
+    "title": "Life360 Tile - Localizador Bluetooth, localizador de Llaves y localizador de Objetos para Llaves, Bolsos y Mucho más.Compatible con iOS y Android. Paquete de 4 (Negro)",
+    "price": 943.91,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318870.2674778,
+    "sent": {
+      "Oferta anunciada (sin validar):943.91": 1797318870.6900094
+    }
+  },
+  "B0DWNMXKXF": {
+    "days": {
+      "2026-12-15": 9637.32
+    },
+    "last_alert": null,
+    "title": "UPPAbaby Carriola De Viaje para Bebé MINU V3, Diseño Ligero y Compacto, Plegado Con Una Sola Mano, Desde El Nacimiento Compatible Con La Parte Superior, Color Greyson (Gris Carbon)",
+    "price": 9637.32,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318873.1378365
+  },
+  "B0DT9MMZTL": {
+    "days": {
+      "2026-12-15": 788.99
+    },
+    "last_alert": null,
+    "title": "UGREEN Cámara Web 4K para PC HD 1080P 60FPS con Micrófono,70° Campo Visión",
+    "price": 788.99,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318882.153648
+  },
+  "B0CMJRHFZL": {
+    "days": {
+      "2026-12-15": 999.0
+    },
+    "last_alert": null,
+    "title": "Hot Wheels City, Pista Lavado de Autos Mega Tiburón con Vehículo Color Reveal y Función de Cambio de Color, para Niños de 3 Años en Adelante",
+    "price": 999.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318885.1091733
+  },
+  "B0DHLSJD87": {
+    "days": {
+      "2026-12-15": 799.0
+    },
+    "last_alert": null,
+    "title": "Blink Outdoor 4: Cámara de seguridad inteligente inalámbrica con dos años de duración de las pilas. Sync module core incluido: Sistema de 2 cámaras",
+    "price": 799.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318887.9898863
+  },
+  "B0GQ33SWXZ": {
+    "days": {
+      "2026-12-15": 1199.0
+    },
+    "last_alert": null,
+    "title": "eufy by Anker C37 Cámara de Seguridad Exterior Wi-Fi Solar 4MP PTZ 360°",
+    "price": 1199.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318891.0338306
+  },
+  "B0B33PXPJT": {
+    "days": {
+      "2026-12-15": 8678.33
+    },
+    "last_alert": "Oferta anunciada (sin validar):8678.33",
+    "title": "Bowers & Wilkins Px8 Auriculares - Negro",
+    "price": 8678.33,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318894.0808206,
+    "sent": {
+      "Oferta anunciada (sin validar):8678.33": 1797318894.5157344
+    }
+  },
+  "B0GLVGDX7C": {
+    "days": {
+      "2026-12-15": 461.0
+    },
+    "last_alert": null,
+    "title": "Wellthy Myo & D-Chiro Inositol 615g 150 Porciones. Mezcla Óptima 40:1, 4000mg Myo y 100mg D-Chiro, 100% Natural, Gluten Free, Sugar Free, Vegan, Botlle Free.",
+    "price": 461.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318897.2964067
+  },
+  "B0DMXBBK36": {
+    "days": {
+      "2026-12-15": 9899.0
+    },
+    "last_alert": null,
+    "title": "Secadora de Cabello Dyson Supersonic r™ Ceramic Pink",
+    "price": 9899.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318903.1984253
+  },
+  "B00006IEEV": {
+    "days": {
+      "2026-12-15": 632.5
+    },
+    "last_alert": null,
+    "title": "Prismacolor - Lápices de colores 3598T Premier, núcleo blando, paquete de 48",
+    "price": 632.5,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318909.1468706
+  },
+  "B0FW4VVPQC": {
+    "days": {
+      "2026-12-15": 4839.99
+    },
+    "last_alert": null,
+    "title": "MERACH Máquina de Remo, Remadora con Resistencia Magnética, App Propia",
+    "price": 4839.99,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318912.0368626
+  },
+  "B0DJ1BDL1P": {
+    "days": {
+      "2026-12-15": 2959.04
+    },
+    "last_alert": null,
+    "title": "LEGO Architecture Fontana di Trevi Modelo de Monumento Italiano, Recuerdo de Roma Coleccionable, Set de construcción para exhibir, Regalo de cumpleaños para Adultos 21062",
+    "price": 2959.04,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318918.1995807
+  },
+  "B018MSDG84": {
+    "days": {
+      "2026-12-15": 425.97
+    },
+    "last_alert": null,
+    "title": "WALI Soporte Doble Monitor para Pantallas hasta 32 Pulgadas, 10KG, Negro",
+    "price": 425.97,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318921.057389
+  },
+  "B00AIYDP2S": {
+    "days": {
+      "2026-12-15": 2248.75
+    },
+    "last_alert": null,
+    "title": "Meguiar's Compuesto M100 Mirror Glaze Pro Speed, 1 Galón",
+    "price": 2248.75,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318924.0664153
+  },
+  "B0DF3NJT61": {
+    "days": {
+      "2026-12-15": 191.2
+    },
+    "last_alert": null,
+    "title": "Dogelthy Premios para Perro de Hígado de Res Deshidratado 100% Naturales",
+    "price": 191.2,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318927.2005517
+  },
+  "B0DZHBST67": {
+    "days": {
+      "2026-12-15": 964.62
+    },
+    "last_alert": null,
+    "title": "Manta pesada de dinosaurio azul de 10 libras para interiores, manta transpirable (127 x 152 cm, 4.5 kg)",
+    "price": 964.62,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318930.089296
+  },
+  "B0B8BZRTYY": {
+    "days": {
+      "2026-12-15": 1219.0
+    },
+    "last_alert": null,
+    "title": "Logitech Zone Vibe 100 Auriculares inalámbricos livianos con micrófono, bluethooth multipunto, Funciona con Teams,Google Meet, Zoom, Mac/PC,Blanco",
+    "price": 1219.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318933.537036
+  },
+  "B0F21VW31Y": {
+    "days": {
+      "2026-12-15": 122.32
+    },
+    "last_alert": null,
+    "title": "Mica Protector de Pantalla Para iPhone 18 Pro Max / 17 Pro Max 6.9\"",
+    "price": 122.32,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797318936.0247092
   }
 }
