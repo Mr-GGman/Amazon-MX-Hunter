@@ -4,7 +4,7 @@ from urllib.parse import urlparse
 import requests
 from bs4 import BeautifulSoup
 BASE='https://www.amazon.com.mx'; NOW=dt.datetime.now(dt.timezone.utc); DAY=NOW.date().isoformat(); start=time.monotonic(); deadline=start+220
-path=Path('history.json'); state=json.loads(path.read_text()) if path.exists() else {}; cfg=json.loads(Path('config.json').read_text()); meta=state.setdefault('_meta',{}); pending=meta.setdefault('pending',{}); session=requests.Session(); session.headers['User-Agent']='AmazonMXHunter/2.3 (personal price monitor)'; blocked=False; errors=0; last_request=0
+path=Path('history.json'); state=json.loads(path.read_text()) if path.exists() else {}; cfg=json.loads(Path('config.json').read_text()); meta=state.setdefault('_meta',{}); pending=meta.setdefault('pending',{}); session=requests.Session(); session.headers['User-Agent']='AmazonMXHunter/2.4 (personal price monitor)'; blocked=False; errors=0; last_request=0
 
 def save():
  tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2)); tmp.replace(path)
@@ -89,12 +89,13 @@ def main():
   if time.time()-pending[asin]<900:continue
   attempted+=1; result=product(asin); pending[asin]=time.time()
   if not result:continue
-  analyzed+=1; new+=asin not in state; title,p,ref,lightning,image=result; item=state.setdefault(asin,{'days':{},'last_alert':None}); days={k:v for k,v in item['days'].items() if k>=(NOW-dt.timedelta(days=90)).date().isoformat()}; prev=[v for k,v in days.items() if k<DAY and k>=(NOW-dt.timedelta(days=30)).date().isoformat()]; baseline=statistics.median(prev) if len(prev)>=7 else None; historical=(1-p/baseline)*100 if baseline else None; advertised=(1-p/ref)*100 if ref and ref>p else 0; target=tracked.get(asin,{}).get('target'); threshold=cfg['min_discount']; kind='Posible anomalía de precio' if historical is not None and historical>=80 else 'Descuento histórico' if historical is not None and historical>=threshold else 'Precio objetivo alcanzado' if target is not None and p<=target else 'Oferta anunciada (sin validar)' if advertised>=threshold else None
-  if lightning and advertised>=threshold:kind='Oferta relámpago anunciada (sin validar)'
+  analyzed+=1; new+=asin not in state; title,p,ref,lightning,image=result; item=state.setdefault(asin,{'days':{},'last_alert':None}); days={k:v for k,v in item['days'].items() if k>=(NOW-dt.timedelta(days=90)).date().isoformat()}; prev=[v for k,v in days.items() if k<DAY and k>=(NOW-dt.timedelta(days=30)).date().isoformat()]; baseline=statistics.median(prev) if len(prev)>=7 else None; historical=(1-p/baseline)*100 if baseline else None; advertised=(1-p/ref)*100 if ref and ref>p else 0; target=tracked.get(asin,{}).get('target'); threshold=cfg['min_discount']; kind='Posible anomalía de precio' if historical is not None and historical>=80 else 'Descuento histórico' if historical is not None and historical>=threshold else 'Precio objetivo alcanzado' if target is not None and p<=target else 'Oferta anunciada' if advertised>=threshold else None
+  if lightning and advertised>=threshold:kind='Oferta relámpago anunciada'
   days[DAY]=min(days.get(DAY,p),p);item.update(days=days,title=title,price=p,last_seen=DAY,last_checked=time.time())
   if kind:
    key=f'{kind}:{p:.2f}'; sent=item.setdefault('sent',{}); sent={k:v for k,v in sent.items() if time.time()-v<86400*30};item['sent']=sent
-   if key not in sent and item.get('last_alert')!=key:
+   legacy_key=f'{kind} (sin validar):{p:.2f}'
+   if key not in sent and legacy_key not in sent and item.get('last_alert') not in (key,legacy_key):
     comparison=baseline if kind in ('Posible anomalía de precio','Descuento histórico') else ref
     discount=(1-p/comparison)*100 if comparison and comparison>p else None
     lowest=min(days.values()); old_prices=list(prev)
