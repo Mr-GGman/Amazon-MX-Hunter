@@ -7,7 +7,7 @@
     "title": "Amazon Echo Pop (modelo más reciente): nuestra bocina más pequeña que se adapta a cualquier habitación (negro), con el Acceso Anticipado de Alexa+",
     "price": 649.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312662.4474294
+    "last_checked": 1797338164.2428932
   },
   "B0CXHM5RY2": {
     "days": {
@@ -17,7 +17,7 @@
     "title": "UGREEN 25000mAh 200W Nexode Power Bank Carga Rápida Cargador Portátil",
     "price": 1999.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312665.364034
+    "last_checked": 1797338167.140457
   },
   "B0CYQK3R12": {
     "days": {
@@ -27,7 +27,7 @@
     "title": "B-FIT Myo Inositol Y D-Chiro Inositol Fórmula 40:1",
     "price": 314.3,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312671.427672
+    "last_checked": 1797338173.2526495
   },
   "B0DB1753RZ": {
     "days": {
@@ -36,7 +36,8 @@
     "last_alert": null,
     "title": "Soundcore by Anker Select 4 GO Bocina Bluetooth Portátil",
     "price": 359.0,
-    "last_seen": "2026-12-15"
+    "last_seen": "2026-12-15",
+    "last_checked": 1797338185.3046784
   },
   "B0DQR69SL4": {
     "days": {
@@ -46,7 +47,7 @@
     "title": "Pasta Dental Blanqueadora Tom's of Maine sin Flúor 4 Pzas de 127 g c/u.",
     "price": 276.44,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312680.279936
+    "last_checked": 1797338182.2590404
   },
   "B0F2TQBG6T": {
     "days": {
@@ -56,7 +57,7 @@
     "title": "Life360 Tile - Localizador Bluetooth, localizador de Llaves y localizador de Objetos para Llaves, Bolsos y Mucho más.Compatible con iOS y Android. Paquete de 4 (Colors)",
     "price": 943.91,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312674.3548954,
+    "last_checked": 1797338176.4103637,
     "sent": {}
   },
   "B0FXYDLXXG": {
@@ -67,7 +68,7 @@
     "title": "Barbie Casa de Los Sueños Premium 2026 de 3 Pisos con 2 Piscinas, Toboganes y Más de 65 Accesorios, 3+ Años",
     "price": 1999.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312668.1108434,
+    "last_checked": 1797338170.390217,
     "sent": {}
   },
   "B0G7HGW13M": {
@@ -78,7 +79,7 @@
     "title": "DREAME D15 Plus Robot Aspirador y trapeador con autovaciado, supersucción de 13 000 Pa, Limpia alfombras, Evita obstáculos, desenreda Todo el Pelo, Limpia Pelo y residuo Animal, batería más Duradera",
     "price": 6499.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312656.205193
+    "last_checked": 1797338158.692027
   },
   "B0GXB2NJF5": {
     "days": {
@@ -88,7 +89,7 @@
     "title": "HONEYWHALE M1 MAX/S2 MAX Scooter Eléctrico 500W-32KM/H-22KM Patin Electrico",
     "price": 6924.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312677.1861157
+    "last_checked": 1797338179.110232
   },
   "B0H7KTBFYD": {
     "days": {
@@ -98,7 +99,7 @@
     "title": "JBL RallyBar XL 2 Barra de Sonido Blutooth para vehículos al Aire última intervensión con Luces LED (Negro)",
     "price": 16756.17,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312653.400303
+    "last_checked": 1797338155.2585356
   },
   "B0HK62MMQ9": {
     "days": {
@@ -108,25 +109,25 @@
     "title": "Shark FlexStyle Gen 2.0 IonCurl 5 en 1 Rizadora, Estilizadora y Secadora",
     "price": 4899.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312659.257774
+    "last_checked": 1797338161.2516603
   },
   "_meta": {
     "pending": {
-      "B0H7KTBFYD": 1797312653.4002807,
-      "B0G7HGW13M": 1797312656.2051702,
-      "B0HK62MMQ9": 1797312659.2577517,
-      "B09WNK39JN": 1797312662.447396,
-      "B0CXHM5RY2": 1797312665.3640091,
-      "B0FXYDLXXG": 1797312668.1108193,
-      "B0CYQK3R12": 1797312671.4276516,
-      "B0F2TQBG6T": 1797312674.3548713,
-      "B01LZU0GYY": 1797332640.3551717,
-      "6072128947": 1797332643.056322,
-      "B09V6W8RX4": 1797332646.0545423,
-      "B0FLYF8DDH": 1797332649.4478862,
-      "B0GXB2NJF5": 1797312677.186091,
-      "B0DQR69SL4": 1797312680.2799106,
-      "B099PVWH1F": 1797332652.2022777,
+      "B0H7KTBFYD": 1797338155.2585092,
+      "B0G7HGW13M": 1797338158.6920028,
+      "B0HK62MMQ9": 1797338161.2516384,
+      "B09WNK39JN": 1797338164.242871,
+      "B0CXHM5RY2": 1797338167.1404345,
+      "B0FXYDLXXG": 1797338170.3901842,
+      "B0CYQK3R12": 1797338173.2526274,
+      "B0F2TQBG6T": 1797338176.4103382,
+      "B01LZU0GYY": 1797338104.4225328,
+      "6072128947": 1797338107.1700284,
+      "B09V6W8RX4": 1797338110.171036,
+      "B0FLYF8DDH": 1797338113.3149674,
+      "B0GXB2NJF5": 1797338179.1101973,
+      "B0DQR69SL4": 1797338182.2590203,
+      "B099PVWH1F": 1797338116.1786323,
       "B0GX7XWK5W": 1797319008.0276647,
       "B0CBD62B3N": 1797319011.0195773,
       "B0DSP8J476": 1797319014.173065,
@@ -144,10 +145,10 @@
       "B0FJM7D7DN": 1797326540.1304474,
       "B09Y9KJ16N": 1797326543.3316197,
       "B0CTD4KGZC": 1797326546.3447988,
-      "B0CJ99ZNF4": 1797332655.0545285,
-      "B0DB1X117H": 1797332658.2877016,
-      "B0H6LH4F8P": 1797332661.0009973,
-      "B0CVVTMWH3": 1797332664.0769842,
+      "B0CJ99ZNF4": 1797338119.1043406,
+      "B0DB1X117H": 1797338122.389347,
+      "B0H6LH4F8P": 1797338125.1137912,
+      "B0CVVTMWH3": 1797338128.1317158,
       "B097YV2YT9": 1797326549.220986,
       "B0BFWMR5W1": 1797326552.1557126,
       "B0FFTLNC5S": 1797326555.3118284,
@@ -164,7 +165,7 @@
       "B092LJJYDQ": 1797326588.4088676,
       "B07SKDTP38": 1797326591.1941311,
       "B0BNH7PJLW": 1797326594.1660447,
-      "B0D18MP3ZR": 1797332666.9857907,
+      "B0D18MP3ZR": 1797338131.0276177,
       "B0CW1PPZ6X": 1797326597.0697489,
       "B09JRR419R": 1797326600.032069,
       "B0CWLS6F77": 1797326603.2410443,
@@ -180,18 +181,18 @@
       "B0HKXCGHWS": 1797332691.100019,
       "B0FPMGZ18H": 1797332694.259177,
       "B0F3J8RY35": 1797332703.0402231,
-      "B0HR8W8KRH": 1797332669.9660769,
+      "B0HR8W8KRH": 1797338133.977966,
       "B0HR92GKCZ": 1797332705.8825214,
       "B0HRZ9CKVB": 1797332709.045138,
       "B0HRZ9BDP1": 1797332711.8886747,
-      "B0HTBNNTX1": 1797332672.8412812,
-      "B0HQHZGVCZ": 1797332675.922729,
+      "B0HTBNNTX1": 1797338136.9467866,
+      "B0HQHZGVCZ": 1797338139.989276,
       "B0HR1FBV5S": 1797332714.9261088,
       "B0HPY7T5FY": 1797332717.8484902,
       "B0HGQTLNNS": 1797332721.0972807,
       "B0HTPQZF52": 1797332723.8934257,
       "B0HTYHB7Z4": 1797332726.9205194,
-      "B0HKJWWYN5": 1797332678.9142427,
+      "B0HKJWWYN5": 1797338143.0287232,
       "B0HD8THRRT": 1797332730.331724,
       "B0HN2YMSFK": 1797332733.284357,
       "B0HF6L9QSJ": 1797332736.0882742,
@@ -207,42 +208,42 @@
       "B0HLKNYLYF": 1797332766.1366732,
       "B0HGHNGKDX": 1797332769.1950116,
       "B0HKL7PZPY": 1797332772.0308304,
-      "B0HRGWD2DZ": 1797312647.1434891,
-      "B0H9SZBQVQ": 1797312650.1511579,
-      "B0HMFNV5Y6": 1797332681.9050992,
-      "B0DB1753RZ": 1797312683.2298706,
+      "B0HRGWD2DZ": 1797338149.0865915,
+      "B0H9SZBQVQ": 1797338152.0496213,
+      "B0HMFNV5Y6": 1797338146.277774,
+      "B0DB1753RZ": 1797338185.3046587,
       "B09YTKF84G": 1797332697.2702558,
       "B0CLQ6XKDV": 1797332700.584539,
-      "B096G34R6P": 1797332616.0172794,
-      "0500294615": 1797332619.1368861,
-      "B0HNS78XH1": 1797332621.9577942,
-      "B0HRQ3V6TV": 1797332625.0750573,
-      "B0H3DXWKZD": 1797332628.0008228,
-      "B0HKHN9CSV": 1797332630.9708033,
-      "B0HBW4W3QY": 1797332633.9892125,
-      "B0HR94C1H8": 1797332636.9953127,
-      "B0FLYGRDKW": 1797332598.2198846,
-      "B0CMFHGJ5Q": 1797318854.955995,
-      "B09B94RL1R": 1797318858.061253,
-      "B07J3ZQZFN": 1797318861.0442808,
-      "B0FZN79QDP": 1797318864.0305405,
-      "B0FSSKYJ37": 1797318867.1857502,
-      "B0D634BYLV": 1797318870.2674687,
-      "B0DWNMXKXF": 1797318873.1378276,
-      "B0FHPM1CZ1": 1797332600.8900623,
-      "B0G5Q57LLW": 1797332604.1002893,
-      "B0DT9MMZTL": 1797318882.1536372,
-      "B0CMJRHFZL": 1797318885.1091645,
-      "B0DHLSJD87": 1797318887.989879,
-      "B0GQ33SWXZ": 1797318891.0338228,
-      "B0B33PXPJT": 1797318894.0808117,
-      "B0GLVGDX7C": 1797318897.2964,
-      "B071JYV6M9": 1797332607.1653996,
-      "B0DMXBBK36": 1797318903.1984181,
-      "B0H3CLS9C3": 1797332609.9110374,
+      "B096G34R6P": 1797338080.0469148,
+      "0500294615": 1797338083.0706773,
+      "B0HNS78XH1": 1797338086.0656047,
+      "B0HRQ3V6TV": 1797338089.071762,
+      "B0H3DXWKZD": 1797338092.059505,
+      "B0HKHN9CSV": 1797338095.01711,
+      "B0HBW4W3QY": 1797338098.0501578,
+      "B0HR94C1H8": 1797338101.091391,
+      "B0FLYGRDKW": 1797338062.1865041,
+      "B0CMFHGJ5Q": 1797338188.1331391,
+      "B09B94RL1R": 1797338191.2955747,
+      "B07J3ZQZFN": 1797338194.231715,
+      "B0FZN79QDP": 1797338197.1404703,
+      "B0FSSKYJ37": 1797338200.1524284,
+      "B0D634BYLV": 1797338203.3397517,
+      "B0DWNMXKXF": 1797338206.3520029,
+      "B0FHPM1CZ1": 1797338064.9289253,
+      "B0G5Q57LLW": 1797338068.2654643,
+      "B0DT9MMZTL": 1797338209.232021,
+      "B0CMJRHFZL": 1797338212.2545257,
+      "B0DHLSJD87": 1797338215.0652947,
+      "B0GQ33SWXZ": 1797338218.3374307,
+      "B0B33PXPJT": 1797338221.3014426,
+      "B0GLVGDX7C": 1797338224.5388656,
+      "B071JYV6M9": 1797338071.2673435,
+      "B0DMXBBK36": 1797338227.373848,
+      "B0H3CLS9C3": 1797338074.014852,
       "B00006IEEV": 1797318909.146864,
       "B0FW4VVPQC": 1797318912.0368526,
-      "B08DXRDBTF": 1797332613.3463926,
+      "B08DXRDBTF": 1797338077.2580101,
       "B0DJ1BDL1P": 1797318918.1995711,
       "B018MSDG84": 1797318921.0573804,
       "B00AIYDP2S": 1797318924.0664055,
@@ -252,10 +253,15 @@
       "B0F21VW31Y": 1797318936.0247016,
       "B0H26G5DN4": 1797332589.0054977,
       "B0HR249SN1": 1797332591.9833431,
-      "B0HR9M451C": 1797332594.936707
+      "B0HR9M451C": 1797338058.924262,
+      "B09B8V1LZ3": 1797338044.1991146,
+      "B0DVJX97PM": 1797338047.1342337,
+      "B09B2SBHQK": 1797338050.1257668,
+      "B0CP31QS6R": 1797338053.267729,
+      "B0F7Z3CBVF": 1797338056.1095567
     },
     "cursor": 0,
-    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 3\nConsultados: 62\nPrecios leídos: 29\nNuevos analizados: 2\nAlertas enviadas: 0\nPendientes nuevos: 30\nErrores HTTP/red: 0",
+    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 5\nConsultados: 62\nPrecios leídos: 31\nNuevos analizados: 5\nAlertas enviadas: 3\nPendientes nuevos: 30\nErrores HTTP/red: 0",
     "last_report_sent": 1797326624.6532898
   },
   "B0GX7XWK5W": {
@@ -992,13 +998,13 @@
   },
   "B0H9SZBQVQ": {
     "days": {
-      "2026-12-15": 829.87
+      "2026-12-15": 821.29
     },
     "last_alert": null,
     "title": "EA SPORTS FC 27 Standard Edition Nintendo Switch 2 |Cartridge I VideoGame |English",
-    "price": 829.87,
+    "price": 821.29,
     "last_seen": "2026-12-15",
-    "last_checked": 1797312650.1511822
+    "last_checked": 1797338152.0496483
   },
   "B09YTKF84G": {
     "days": {
@@ -1028,7 +1034,7 @@
     "title": "AVERA Calefactor eléctrico Chimenea 32 in 81 cm Cobertura 30 m2 CAL0532",
     "price": 3529.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318854.956007
+    "last_checked": 1797338188.1331644
   },
   "B09B94RL1R": {
     "days": {
@@ -1038,7 +1044,7 @@
     "title": "Amazon Echo Dot (5.ª generación), bocina Alexa con sonido vibrante, ideal para recámaras, comedores y oficinas (blanco), con el Acceso Anticipado de Alexa+",
     "price": 799.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318858.0612617,
+    "last_checked": 1797338191.2955995,
     "sent": {
       "Oferta anunciada (sin validar):799.00": 1797318858.4947143
     }
@@ -1051,7 +1057,7 @@
     "title": "70mai T800E Dashcam para Auto 4K+1080P+1080P de 3 Canales, GPS, Wi-Fi 6",
     "price": 2799.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318861.0442896
+    "last_checked": 1797338194.231742
   },
   "B0FZN79QDP": {
     "days": {
@@ -1061,7 +1067,7 @@
     "title": "Dyson Piston Animal V16 Aspiradora inalámbrica - con Nuevo Cabezal cónico Antienredos, Aun mas Potente, para Todo Tipo de Pisos. Filtracion HEPA",
     "price": 15299.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318864.0305486
+    "last_checked": 1797338197.1404932
   },
   "B0FSSKYJ37": {
     "days": {
@@ -1071,7 +1077,7 @@
     "title": "mixsoon Bean Sun Serum – FPS 50+ PA++++, Protector Solar tipo sérum 50 ml",
     "price": 250.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318867.185759
+    "last_checked": 1797338200.1524541
   },
   "B0D634BYLV": {
     "days": {
@@ -1081,7 +1087,7 @@
     "title": "Life360 Tile - Localizador Bluetooth, localizador de Llaves y localizador de Objetos para Llaves, Bolsos y Mucho más.Compatible con iOS y Android. Paquete de 4 (Negro)",
     "price": 943.91,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318870.2674778,
+    "last_checked": 1797338203.3397815,
     "sent": {
       "Oferta anunciada (sin validar):943.91": 1797318870.6900094
     }
@@ -1094,7 +1100,7 @@
     "title": "UPPAbaby Carriola De Viaje para Bebé MINU V3, Diseño Ligero y Compacto, Plegado Con Una Sola Mano, Desde El Nacimiento Compatible Con La Parte Superior, Color Greyson (Gris Carbon)",
     "price": 9637.32,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318873.1378365
+    "last_checked": 1797338206.3520281
   },
   "B0DT9MMZTL": {
     "days": {
@@ -1104,7 +1110,7 @@
     "title": "UGREEN Cámara Web 4K para PC HD 1080P 60FPS con Micrófono,70° Campo Visión",
     "price": 788.99,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318882.153648
+    "last_checked": 1797338209.2320442
   },
   "B0CMJRHFZL": {
     "days": {
@@ -1114,7 +1120,7 @@
     "title": "Hot Wheels City, Pista Lavado de Autos Mega Tiburón con Vehículo Color Reveal y Función de Cambio de Color, para Niños de 3 Años en Adelante",
     "price": 999.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318885.1091733
+    "last_checked": 1797338212.254549
   },
   "B0DHLSJD87": {
     "days": {
@@ -1124,7 +1130,7 @@
     "title": "Blink Outdoor 4: Cámara de seguridad inteligente inalámbrica con dos años de duración de las pilas. Sync module core incluido: Sistema de 2 cámaras",
     "price": 799.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318887.9898863
+    "last_checked": 1797338215.0653176
   },
   "B0GQ33SWXZ": {
     "days": {
@@ -1134,7 +1140,7 @@
     "title": "eufy by Anker C37 Cámara de Seguridad Exterior Wi-Fi Solar 4MP PTZ 360°",
     "price": 1199.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318891.0338306
+    "last_checked": 1797338218.337453
   },
   "B0B33PXPJT": {
     "days": {
@@ -1144,7 +1150,7 @@
     "title": "Bowers & Wilkins Px8 Auriculares - Negro",
     "price": 8678.33,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318894.0808206,
+    "last_checked": 1797338221.3014643,
     "sent": {
       "Oferta anunciada (sin validar):8678.33": 1797318894.5157344
     }
@@ -1157,17 +1163,17 @@
     "title": "Wellthy Myo & D-Chiro Inositol 615g 150 Porciones. Mezcla Óptima 40:1, 4000mg Myo y 100mg D-Chiro, 100% Natural, Gluten Free, Sugar Free, Vegan, Botlle Free.",
     "price": 461.0,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318897.2964067
+    "last_checked": 1797338224.5388901
   },
   "B0DMXBBK36": {
     "days": {
-      "2026-12-15": 9899.0
+      "2026-12-15": 8171.63
     },
     "last_alert": null,
     "title": "Secadora de Cabello Dyson Supersonic r™ Ceramic Pink",
-    "price": 9899.0,
+    "price": 8171.63,
     "last_seen": "2026-12-15",
-    "last_checked": 1797318903.1984253
+    "last_checked": 1797338227.3738701
   },
   "B00006IEEV": {
     "days": {
@@ -1278,5 +1284,64 @@
     "price": 559.0,
     "last_seen": "2026-12-15",
     "last_checked": 1797332591.9833515
+  },
+  "B09B8V1LZ3": {
+    "days": {
+      "2026-12-15": 799.0
+    },
+    "last_alert": "Oferta anunciada (sin validar):799.00",
+    "title": "Amazon Echo Dot (5.ª generación), bocina Alexa con sonido vibrante, ideal para recámaras, comedores y oficinas (negro), con el Acceso Anticipado de Alexa+",
+    "price": 799.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797338044.1991267,
+    "sent": {
+      "Oferta anunciada (sin validar):799.00": 1797338044.618528
+    }
+  },
+  "B0DVJX97PM": {
+    "days": {
+      "2026-12-15": 499.0
+    },
+    "last_alert": "Oferta anunciada (sin validar):499.00",
+    "title": "Amazon Fire TV Stick HD (modelo más reciente): Control remoto por voz Alexa que recibe alimentación a través de la televisión y se configura fácilmente, encuentra programas más rápido con Alexa+",
+    "price": 499.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797338047.1342423,
+    "sent": {
+      "Oferta anunciada (sin validar):499.00": 1797338047.5377336
+    }
+  },
+  "B09B2SBHQK": {
+    "days": {
+      "2026-12-15": 1649.0
+    },
+    "last_alert": null,
+    "title": "Amazon Echo Show 5 (modelo más reciente), Pantalla inteligente con graves más profundos y sonido más claro, Negro, con el Acceso Anticipado de Alexa+",
+    "price": 1649.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797338050.1257772
+  },
+  "B0CP31QS6R": {
+    "days": {
+      "2026-12-15": 2399.0
+    },
+    "last_alert": null,
+    "title": "Amazon Kindle 16 GB (modelo 2024): Ahora con cambios de página más rápidos y mayor contraste, para una experiencia de lectura mejorada - Matcha",
+    "price": 2399.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797338053.2677376
+  },
+  "B0F7Z3CBVF": {
+    "days": {
+      "2026-12-15": 749.0
+    },
+    "last_alert": "Oferta anunciada (sin validar):749.00",
+    "title": "Amazon Fire TV Stick 4K Plus (modelo más reciente), compatible con Wi-Fi 6, Dolby Vision/Atmos, encuentra programas más rápido con Alexa+",
+    "price": 749.0,
+    "last_seen": "2026-12-15",
+    "last_checked": 1797338056.1095662,
+    "sent": {
+      "Oferta anunciada (sin validar):749.00": 1797338056.551854
+    }
   }
 }
