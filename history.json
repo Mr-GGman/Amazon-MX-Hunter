@@ -3402,99 +3402,126 @@
       "B0BRSH1N99": 1797458645.762818,
       "B0FDW2321X": 1797458648.744837,
       "B0FDW6YQGD": 1797458652.1161194,
-      "B0C3L52PXN": 0,
-      "B0C3L2ZR6T": 0,
-      "B0FDWCLCKQ": 0,
-      "B0B8TZGX6P": 0,
-      "B0CC21NBDJ": 0,
-      "B0B4RJD2TQ": 0,
-      "B0FB2ZH32X": 0,
-      "B0B4R6PSYD": 0,
-      "B0F4XGTY53": 0,
-      "B01GH5GSLG": 0,
-      "B09X6FNCT7": 0,
-      "B01GH5K1S2": 0,
-      "B09JNF5L6D": 0,
-      "B0FXM67DF7": 0,
-      "B0FXM643QR": 0,
-      "B0FXM5JGL8": 0,
-      "B0FXLZS7SZ": 0,
-      "B0FXM46H88": 0,
-      "B0FXM5FHX5": 0,
-      "B0HB4SH2QQ": 0,
-      "B07L5HSKY7": 0,
-      "B07L5JBRCZ": 0,
-      "B07STZDZFX": 0,
-      "B0DPRP8XGG": 0,
-      "B0F2G3FRPV": 0,
-      "B0BWYV6BCH": 0,
-      "B0BWYN3GK6": 0,
-      "B0FMXKZ4RY": 0,
-      "B0FMY3M5YX": 0,
-      "B0DQTYHHHD": 0,
-      "B0DQTWGXX3": 0,
-      "B0GR98XKDT": 0,
-      "B0HJD3CBHX": 0,
-      "B0GR8Y85MC": 0,
-      "B0HJD3F1DC": 0,
-      "B0B38GSN1D": 0,
-      "B0FXB8Z5DS": 0,
-      "B0FM6NY38V": 0,
-      "B0HBQPQX9M": 0,
-      "B086V85688": 0,
-      "6075508058": 0,
-      "B094PP2JTX": 0,
-      "B0FFNDB7QH": 0,
-      "8411485161": 0,
-      "B0HJ2548XF": 0,
-      "B0H831J6J4": 0,
-      "B0HKS1Y516": 0,
-      "B0HF5K2N9S": 0,
-      "B0H54Z2CCY": 0,
-      "B00LM0U8I6": 0,
-      "B00QHURLHM": 0,
-      "B0CD2DWRY7": 0,
-      "B07PGTKS6K": 0,
-      "B097TTMYSH": 0,
-      "B07BN959SN": 0,
-      "B01ALW30QC": 0,
-      "B0DJFXZJ9Z": 0,
-      "B0DM8X4KJX": 0,
-      "B0FMYBG86P": 0,
-      "B0FMY6SHHX": 0,
-      "B0FMY5Q785": 0,
-      "B0F1XNCY4B": 0,
-      "B0DG8TFNPG": 0,
-      "B0DJX5G1FF": 0,
-      "B0H39C2F8H": 0,
-      "B0GJSTH96T": 0,
-      "B093LSTLVK": 0,
-      "B0D15K4C1J": 0,
-      "B0HHHZVC68": 0,
-      "B0HC4X9JPH": 0,
-      "B0HJDGVWYP": 0,
-      "B0BG52D3RM": 0,
-      "B0C4ZTPS2X": 0,
-      "B0F7TN15LB": 0,
-      "B08W37L1VN": 0,
-      "B0C5KHY31F": 0,
-      "B0FQK1CR35": 0,
-      "B0B5CNGKRH": 0,
-      "B0H5PKBDVB": 0,
-      "B0HQHVLJ4N": 0,
-      "B0H6KNK9S4": 0,
-      "B0HJD1KQQ6": 0,
-      "B0FKN7CZS7": 0,
-      "B0FT74DLH2": 0,
-      "B0FT6QT3V1": 0,
-      "B0HD6QBTGV": 0,
-      "B0HD6RQ84N": 0,
-      "B0F99RVCTY": 0,
-      "B0FT77V5NF": 0,
-      "B0D2VV2MKF": 0
+      "B0C3L52PXN": 1797460485.5261374,
+      "B0C3L2ZR6T": 1797460488.305097,
+      "B0FDWCLCKQ": 1797460491.4127896,
+      "B0B8TZGX6P": 1797460494.3848217,
+      "B0CC21NBDJ": 1797460497.496484,
+      "B0B4RJD2TQ": 1797460500.4477916,
+      "B0FB2ZH32X": 1797460503.301152,
+      "B0B4R6PSYD": 1797460506.330663,
+      "B0F4XGTY53": 1797460509.3887131,
+      "B01GH5GSLG": 1797460512.999541,
+      "B09X6FNCT7": 1797460515.56805,
+      "B01GH5K1S2": 1797460518.9913042,
+      "B09JNF5L6D": 1797460521.7026393,
+      "B0FXM67DF7": 1797460524.4850483,
+      "B0FXM643QR": 1797460527.7139308,
+      "B0FXM5JGL8": 1797460530.392859,
+      "B0FXLZS7SZ": 1797460533.4415107,
+      "B0FXM46H88": 1797460536.3744547,
+      "B0FXM5FHX5": 1797460539.4460557,
+      "B0HB4SH2QQ": 1797460542.1036813,
+      "B07L5HSKY7": 1797460545.3161454,
+      "B07L5JBRCZ": 1797460548.3378716,
+      "B07STZDZFX": 1797460551.2772293,
+      "B0DPRP8XGG": 1797460554.3821595,
+      "B0F2G3FRPV": 1797460557.1966388,
+      "B0BWYV6BCH": 1797460560.4352005,
+      "B0BWYN3GK6": 1797460563.2815442,
+      "B0FMXKZ4RY": 1797460566.2127304,
+      "B0FMY3M5YX": 1797460569.1136866,
+      "B0DQTYHHHD": 1797460572.211427,
+      "B0DQTWGXX3": 1797460575.3684413,
+      "B0GR98XKDT": 1797460578.3546052,
+      "B0HJD3CBHX": 1797460581.2748995,
+      "B0GR8Y85MC": 1797460584.2856178,
+      "B0HJD3F1DC": 1797460587.2336457,
+      "B0B38GSN1D": 1797460590.3876555,
+      "B0FXB8Z5DS": 1797460593.559931,
+      "B0FM6NY38V": 1797460596.241237,
+      "B0HBQPQX9M": 1797460599.2936363,
+      "B086V85688": 1797460602.3407104,
+      "6075508058": 1797460605.44436,
+      "B094PP2JTX": 1797460608.2095478,
+      "B0FFNDB7QH": 1797460611.241758,
+      "8411485161": 1797460614.3890545,
+      "B0HJ2548XF": 1797460617.2354975,
+      "B0H831J6J4": 1797460620.2741494,
+      "B0HKS1Y516": 1797460623.289763,
+      "B0HF5K2N9S": 1797460626.6187174,
+      "B0H54Z2CCY": 1797460629.587301,
+      "B00LM0U8I6": 1797460633.0333369,
+      "B00QHURLHM": 1797460636.2283366,
+      "B0CD2DWRY7": 1797460638.651426,
+      "B07PGTKS6K": 1797460641.9130254,
+      "B097TTMYSH": 1797460645.0963008,
+      "B07BN959SN": 1797460647.934609,
+      "B01ALW30QC": 1797460651.5415406,
+      "B0DJFXZJ9Z": 1797460654.1774015,
+      "B0DM8X4KJX": 1797460657.0563931,
+      "B0FMYBG86P": 1797460659.863478,
+      "B0FMY6SHHX": 1797460662.8751125,
+      "B0FMY5Q785": 1797460665.9844675,
+      "B0F1XNCY4B": 1797460668.93463,
+      "B0DG8TFNPG": 1797460672.0430503,
+      "B0DJX5G1FF": 1797460674.9217925,
+      "B0H39C2F8H": 1797460678.030683,
+      "B0GJSTH96T": 1797460681.0375657,
+      "B093LSTLVK": 1797460684.0853202,
+      "B0D15K4C1J": 1797460686.8606715,
+      "B0HHHZVC68": 1797460690.0402157,
+      "B0HC4X9JPH": 1797460692.8540528,
+      "B0HJDGVWYP": 1797460696.1817567,
+      "B0BG52D3RM": 1797460699.0579093,
+      "B0C4ZTPS2X": 1797460702.2251117,
+      "B0F7TN15LB": 1797460705.073327,
+      "B08W37L1VN": 1797460708.2051795,
+      "B0C5KHY31F": 1797460711.0545955,
+      "B0FQK1CR35": 1797460714.192699,
+      "B0B5CNGKRH": 1797460717.3766406,
+      "B0H5PKBDVB": 1797460720.1436996,
+      "B0HQHVLJ4N": 1797460723.0078082,
+      "B0H6KNK9S4": 1797460725.9654186,
+      "B0HJD1KQQ6": 1797460728.9840443,
+      "B0FKN7CZS7": 1797460732.0257204,
+      "B0FT74DLH2": 1797460735.1067615,
+      "B0FT6QT3V1": 1797460738.2231355,
+      "B0HD6QBTGV": 1797460741.2437541,
+      "B0HD6RQ84N": 1797460744.4459333,
+      "B0F99RVCTY": 1797460747.5563753,
+      "B0FT77V5NF": 1797460750.2626603,
+      "B0D2VV2MKF": 1797460752.9532468,
+      "B0D41YCLW8": 1797460756.3402095,
+      "B07MPCCDM7": 1797460759.4144433,
+      "B0GCBV5MZT": 1797460762.0681508,
+      "B0H36T76JZ": 1797460764.8810465,
+      "B0D8VYW979": 1797460768.2434602,
+      "B0D8W1STP5": 1797460771.2934067,
+      "B0D8VYYFRF": 1797460774.2491944,
+      "B0DJP46HWD": 1797460777.2483006,
+      "B0D8VZKH46": 1797460780.2405066,
+      "B0DJP1PCN4": 1797460783.3088875,
+      "B0D6DLJJ7L": 1797460786.0452273,
+      "B0D6DNTZ5H": 1797460789.138136,
+      "B0D6DJ8LPF": 1797460791.9476402,
+      "B0D6D2QM3W": 1797460794.9659274,
+      "B0D6DHLM8V": 1797460798.0790715,
+      "B0D792F9VR": 1797460801.2677333,
+      "B0HG9WBYY3": 1797460804.028849,
+      "B0H7BW9M5J": 1797460807.0122476,
+      "B0H7BRJ96S": 1797460810.0002108,
+      "B0H7BL24KT": 1797460813.0119505,
+      "B0H7BKRV9N": 1797460816.0452971,
+      "B0F1XH1HXY": 1797460819.0551846,
+      "B0F1X3XHD6": 1797460822.2104046,
+      "B0F336C3K9": 1797460824.9742994,
+      "B0F1X7M849": 1797460828.114307,
+      "B09SNR2B97": 0,
+      "B0FM1RC8RR": 0
     },
-    "cursor": 23,
-    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 16\nConsultados: 113\nPrecios leídos: 41\nNuevos analizados: 41\nAlertas enviadas: 10\nPendientes nuevos: 1450\nErrores HTTP/red: 0\nFuentes leídas: 24\nConsultas sin precio válido: 72\nOfertas elegibles: 10\nDuplicadas: 0\nEnvíos fallidos: 0",
+    "cursor": 20,
+    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 27\nConsultados: 115\nPrecios leídos: 38\nNuevos analizados: 38\nAlertas enviadas: 8\nPendientes nuevos: 1439\nErrores HTTP/red: 0\nFuentes leídas: 24\nConsultas sin precio válido: 77\nOfertas elegibles: 8\nDuplicadas: 0\nEnvíos fallidos: 0",
     "last_report_sent": 1797439610.0038462
   },
   "B0GX7XWK5W": {
@@ -23376,5 +23403,409 @@
     "price": 169.14,
     "last_seen": "2026-12-16",
     "last_checked": 1797458585.8177242
+  },
+  "B0B38GSN1D": {
+    "days": {
+      "2026-12-16": 169.0
+    },
+    "last_alert": null,
+    "title": "TAIMEI Bolsas para desechos de mascotas, 25 rollos en 375 piezas, Desechable portátil para caminar y viajar al aire libre,bolsa de limpieza montada en el vehículo.(Verde)",
+    "price": 169.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460590.3876646
+  },
+  "B0FXB8Z5DS": {
+    "days": {
+      "2026-12-16": 149.99
+    },
+    "last_alert": null,
+    "title": "Tapete Absorbente para Perro y Gato, Alfombrilla para Comida Mascotas",
+    "price": 149.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460593.5599377
+  },
+  "B0FM6NY38V": {
+    "days": {
+      "2026-12-16": 83.99
+    },
+    "last_alert": null,
+    "title": "Silicón automotriz Rojo 100% acético RTV PERMATEX® Tubo 75 g",
+    "price": 83.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460596.2412438
+  },
+  "B0HBQPQX9M": {
+    "days": {
+      "2026-12-16": 149.0
+    },
+    "last_alert": null,
+    "title": "3pcs Lápiz Removedor de Rayones, Restaurador de Pintura Automotriz, Negro",
+    "price": 149.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460599.2936423
+  },
+  "B086V85688": {
+    "days": {
+      "2026-12-16": 169.0
+    },
+    "last_alert": null,
+    "title": "13 Piezas Kit de Herramienta de eliminación de Recorte automático con removedor de Clip de Sujetador y Plumero de Rejilla de ventilación para automóvil Estéreo de Radio automotriz",
+    "price": 169.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460602.3407166
+  },
+  "B0FFNDB7QH": {
+    "days": {
+      "2026-12-16": 9.99
+    },
+    "last_alert": null,
+    "title": "La canción de Aquiles",
+    "price": 9.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460611.2417643
+  },
+  "B0HJ2548XF": {
+    "days": {
+      "2026-12-16": 553.52
+    },
+    "last_alert": null,
+    "title": "Cajas Regalo Navidad Luminosas 3Pcs con 8 Modos LED, Navidad Decoración",
+    "price": 553.52,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460617.2355058
+  },
+  "B0H831J6J4": {
+    "days": {
+      "2026-12-16": 99.0
+    },
+    "last_alert": "Oferta anunciada:99.00",
+    "title": "Árbol de Navidad Magnético para Refrigerador, Decoración Navideña",
+    "price": 99.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460620.2741578,
+    "sent": {
+      "Oferta anunciada:99.00": 1797460621.5632768
+    }
+  },
+  "B0HKS1Y516": {
+    "days": {
+      "2026-12-16": 69.0
+    },
+    "last_alert": "Oferta anunciada:69.00",
+    "title": "Kit de árbol de Navidad con Cuentas de Bricolaje, Kit de Artesanía de árbol de Navidad con Arte de Diamante con Luces LED, Decoración de Mesa 3D, kit de arte en 3D con abalorios y perlas para adultos principiantes, El mejor regalo de Navidad",
+    "price": 69.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460623.2897708,
+    "sent": {
+      "Oferta anunciada:69.00": 1797460624.690155
+    }
+  },
+  "B0HF5K2N9S": {
+    "days": {
+      "2026-12-16": 79.0
+    },
+    "last_alert": "Oferta anunciada:79.00",
+    "title": "Kit de Árbol de Navidad con Cuentas de Bricolaje, DIY Perlas Christmas Tree",
+    "price": 79.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460626.6187253,
+    "sent": {
+      "Oferta anunciada:79.00": 1797460627.895513
+    }
+  },
+  "B0H54Z2CCY": {
+    "days": {
+      "2026-12-16": 79.0
+    },
+    "last_alert": null,
+    "title": "50 Adornos de Copos de Nieve Blancos con Purpurina, Copos de Nieve de Arbol de Navidad, Astico Blanco en Forma de Copo de Nieve, Decoración de Plástico para Árbol de Navidad Interior y Exterior",
+    "price": 79.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460629.5873091
+  },
+  "B00LM0U8I6": {
+    "days": {
+      "2026-12-16": 179.0
+    },
+    "last_alert": null,
+    "title": "UGREEN Cable Auxiliar 3.5 mm Macho a Macho en Ángulo de 90 Grados, 0.5 m",
+    "price": 179.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460633.0333495
+  },
+  "B00QHURLHM": {
+    "days": {
+      "2026-12-16": 3115.0
+    },
+    "last_alert": null,
+    "title": "Behringer Audio Interface 4-Channel UMC404HD",
+    "price": 3115.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460636.228344
+  },
+  "B0CD2DWRY7": {
+    "days": {
+      "2026-12-16": 129.99
+    },
+    "last_alert": null,
+    "title": "Divisor de Audio y micrófono(21CM), Adaptador de Auriculares 3.5mm 2 Macho a 1 Hembra Compatible con computadoras",
+    "price": 129.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460638.6514335
+  },
+  "B07PGTKS6K": {
+    "days": {
+      "2026-12-16": 300.99
+    },
+    "last_alert": null,
+    "title": "ASHATA Extractor de Audio HDMI 4K@30Hz, HDMI a HDMI+SPDIF+3.5mm",
+    "price": 300.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460641.913033
+  },
+  "B097TTMYSH": {
+    "days": {
+      "2026-12-16": 1291.99
+    },
+    "last_alert": null,
+    "title": "Boss BT-Dual Bluetooth Audio Midi Dual Adaptador",
+    "price": 1291.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460645.096308
+  },
+  "B07BN959SN": {
+    "days": {
+      "2026-12-16": 399.49
+    },
+    "last_alert": "Oferta anunciada:399.49",
+    "title": "SONGMICS Zapatero de 4 Niveles, Estantería de Metal, para 16 a 20 Pares",
+    "price": 399.49,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460647.9346168,
+    "sent": {
+      "Oferta anunciada:399.49": 1797460649.1595395
+    }
+  },
+  "B01ALW30QC": {
+    "days": {
+      "2026-12-16": 83.0
+    },
+    "last_alert": null,
+    "title": "Mustela, Crema Contra las Rozaduras para Bebé 123, 54g",
+    "price": 83.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460651.5415468
+  },
+  "B0DJFXZJ9Z": {
+    "days": {
+      "2026-12-16": 129.0
+    },
+    "last_alert": null,
+    "title": "Cetaphil Baby Baño Líquido Rostro Cuerpo Cabello Bebés Piel Sensible 300 ml",
+    "price": 129.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460654.1774075
+  },
+  "B0DG8TFNPG": {
+    "days": {
+      "2026-12-16": 445.0
+    },
+    "last_alert": null,
+    "title": "The Ordinary Clear Set, Kit de Skincare para Piel propensa a brotes — Régimen de 3 pasos que incluye: Glucoside Foaming Cleanser, Salicylic Acid 2% Solution y Natural Moisturizing Factors + Beta Glucan",
+    "price": 445.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460672.0430577
+  },
+  "B0DJX5G1FF": {
+    "days": {
+      "2026-12-16": 279.0
+    },
+    "last_alert": null,
+    "title": "Lip Oil Hidratante Lip Gloss, Juego de 5 Colores",
+    "price": 279.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460674.9217997
+  },
+  "B0GJSTH96T": {
+    "days": {
+      "2026-12-16": 189.0
+    },
+    "last_alert": null,
+    "title": "Mochila Deportiva con Cordón, Bolsas Impermeable de Cuerdas, Compartimento Separado para Zapatos y Bolsillo Resistente a La Humedad, para Deportes, Playa, Yoga, Viajes, Gimnasio",
+    "price": 189.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460681.0375724
+  },
+  "B0HHHZVC68": {
+    "days": {
+      "2026-12-16": 479.99
+    },
+    "last_alert": null,
+    "title": "Pruebador de Circuito y Relé Automotriz 3 en 1, CC 3.5 V-36 V para Auto",
+    "price": 479.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460690.0402253
+  },
+  "B0HJDGVWYP": {
+    "days": {
+      "2026-12-16": 1571.5
+    },
+    "last_alert": null,
+    "title": "Stellar Blade Complete Edition NSW2",
+    "price": 1571.5,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460696.181764
+  },
+  "B0BG52D3RM": {
+    "days": {
+      "2026-12-16": 494.0
+    },
+    "last_alert": null,
+    "title": "FABB Consola de Juegos Retro inalámbrica de 2.4 G, Videojuegos Plug and Play para TV, Consola Arcade 64G 4K integrada en más de 10000 Juegos, con 2 mandos",
+    "price": 494.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460699.0579162
+  },
+  "B0C4ZTPS2X": {
+    "days": {
+      "2026-12-16": 596.7
+    },
+    "last_alert": null,
+    "title": "Chefman Plancha eléctrica con control de temperatura extraíble, parrilla ideal para hamburguesas, huevos, plancha para panqueques, superficie de cocción antiadherente fácil de limpiar 10 x 16 pulgadas",
+    "price": 596.7,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460702.2251215
+  },
+  "B0F7TN15LB": {
+    "days": {
+      "2026-12-16": 8399.0
+    },
+    "last_alert": null,
+    "title": "Motorola Moto Edge 60 Pro 12+512gb Verde",
+    "price": 8399.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460705.0733361
+  },
+  "B08W37L1VN": {
+    "days": {
+      "2026-12-16": 298.99
+    },
+    "last_alert": null,
+    "title": "E T EASYTAO | Wifi Smart Plug Paquete de 2, Enchufe Inteligente, Toma de Corriente Inalámbrica Compatible con Amazon Alexa, Google Home y IFTTT,Control Remoto via APP los Dispositivos Eléctricos",
+    "price": 298.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460708.205187
+  },
+  "B0C5KHY31F": {
+    "days": {
+      "2026-12-16": 93.0
+    },
+    "last_alert": null,
+    "title": "Raganet | 100 Guantes de Nitrilo Vinil de Alta Calidad Color Negro, Sin Látex, Sin Polvo, Diseño Ambidiestro, Ajuste Perfecto, Desechables y Resistentes Talla Grande",
+    "price": 93.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460711.0546038
+  },
+  "B0FQK1CR35": {
+    "days": {
+      "2026-12-16": 188.1
+    },
+    "last_alert": "Oferta anunciada:188.10",
+    "title": "LUKITO Multicontacto Regleta 12 En1, Extensión Eléctrica con Protección contra Sobrecargas, Conector Multiple para Escritorio con Cable De 1.8m, 8 Salidas CA Y 4 Puertos USB (1 USB-c)",
+    "price": 188.1,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460714.1927075,
+    "sent": {
+      "Oferta anunciada:188.10": 1797460715.2486384
+    }
+  },
+  "B0B5CNGKRH": {
+    "days": {
+      "2026-12-16": 351.2
+    },
+    "last_alert": "Oferta anunciada:351.20",
+    "title": "TESSAN Regleta Multicontacto con 900J Supresor de Picos, 1.5M, Gris",
+    "price": 351.2,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460717.376651,
+    "sent": {
+      "Oferta anunciada:351.20": 1797460718.0007894
+    }
+  },
+  "B0H5PKBDVB": {
+    "days": {
+      "2026-12-16": 498.0
+    },
+    "last_alert": null,
+    "title": "E T EASYTAO Enchufe Inteligente, Mini Contacto Alexa Wifi Smart Plug Compatible con Smartlife Amazon Alexa, Google Home, Sola 2.4G WiFi, Control Remoto via APP los Dispositivos Eléctricos, 4 PACK",
+    "price": 498.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460720.1437066
+  },
+  "B0HQHVLJ4N": {
+    "days": {
+      "2026-12-16": 5859.0
+    },
+    "last_alert": null,
+    "title": "Lenovo Thinkpad T490 Computadora Portátil, Core i7-8th(reacondicionado)",
+    "price": 5859.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460723.0078142
+  },
+  "B0H6KNK9S4": {
+    "days": {
+      "2026-12-16": 269.99
+    },
+    "last_alert": null,
+    "title": "SONGMICS Organizador de Cocina, 2 Niveles con Cajón Deslizante",
+    "price": 269.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460725.965427
+  },
+  "B0HJD1KQQ6": {
+    "days": {
+      "2026-12-16": 179.0
+    },
+    "last_alert": null,
+    "title": "Pelota Arcoíris Muñeca Rebotadora, Entrenamiento Visual",
+    "price": 179.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460728.9840508
+  },
+  "B0FKN7CZS7": {
+    "days": {
+      "2026-12-16": 299.99
+    },
+    "last_alert": "Oferta anunciada:299.99",
+    "title": "FlyDog Control Remoto Trailer Juguete Regalos para Niño,Camión RC con Remolque, vehículo de Transporte con Furgoneta, barricadas y Coches, camión contenedor para niños y niñas.",
+    "price": 299.99,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460732.025729,
+    "sent": {
+      "Oferta anunciada:299.99": 1797460733.1110759
+    }
+  },
+  "B0D41YCLW8": {
+    "days": {
+      "2026-12-16": 8435.48
+    },
+    "last_alert": null,
+    "title": "WiiM Ultra Streamer Hi-Res con Pantalla táctil y DAC ESS, Gris Espacial",
+    "price": 8435.48,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460756.3402169
+  },
+  "B07MPCCDM7": {
+    "days": {
+      "2026-12-16": 988.0
+    },
+    "last_alert": "Oferta anunciada:988.00",
+    "title": "Baby Einstein Kickin’ Tunes - Gimnasio de Actividades 4 en 1 para bebé, con música y Luces, Dos Barras de Juguetes, Piano de Juguete para Aprender español, inglés, francés y alemán (Azul)",
+    "price": 988.0,
+    "last_seen": "2026-12-16",
+    "last_checked": 1797460759.4144526,
+    "sent": {
+      "Oferta anunciada:988.00": 1797460760.0202644
+    }
   }
 }
