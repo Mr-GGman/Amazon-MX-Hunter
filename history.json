@@ -5369,9 +5369,10 @@
       "B0HN996LWC": 1797980067.1800833,
       "B09WH74VWC": 1797980070.3279467
     },
-    "cursor": 9,
-    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 25\nConsultados: 115\nPrecios leídos: 20\nNuevos analizados: 20\nAlertas enviadas: 0\nPendientes nuevos: 2208\nErrores HTTP/red: 1\nFuentes leídas: 24\nConsultas sin precio válido: 95\nOfertas elegibles: 0\nDuplicadas: 0\nEnvíos fallidos: 0",
-    "last_report_sent": 1797972666.5820503
+    "cursor": 11,
+    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 0\nConsultados: 0\nPrecios leídos: 0\nNuevos analizados: 0\nAlertas enviadas: 0\nPendientes nuevos: 2208\nErrores HTTP/red: 0\nFuentes leídas: 2\nConsultas sin precio válido: 0\nOfertas elegibles: 0\nDuplicadas: 0\nEnvíos fallidos: 0",
+    "last_report_sent": 1797972666.5820503,
+    "cooldown_until": 1797986087.1375308
   },
   "B0GX7XWK5W": {
     "days": {
