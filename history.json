@@ -3964,15 +3964,15 @@
       "B0C6FVP964": 1797548079.306254,
       "B0F3G4G1Z5": 1797548082.322815,
       "B0CNY8W8YC": 1797550303.0123854,
-      "B0FP4J8N1M": 1798234755.0120542,
-      "B0F4X2BWJ7": 1798234758.165784,
-      "B0F4WNZ2QW": 1798234761.102554,
-      "B0FP4HNTMD": 1798234779.1756823,
-      "B0F4WTPF1Z": 1798234788.0957842,
-      "B0FP4GSDGP": 1798234791.0709875,
-      "B0FW7GNWX3": 1798234793.9349759,
-      "B0GVG5NXJW": 1798234797.0568552,
-      "B0FT34V2P8": 1798234800.0742466,
+      "B0FP4J8N1M": 1798297962.3282163,
+      "B0F4X2BWJ7": 1798297965.6550307,
+      "B0F4WNZ2QW": 1798297968.486024,
+      "B0FP4HNTMD": 1798297986.4747493,
+      "B0F4WTPF1Z": 1798297995.4376953,
+      "B0FP4GSDGP": 1798297998.420154,
+      "B0FW7GNWX3": 1798298001.4367607,
+      "B0GVG5NXJW": 1798298004.47913,
+      "B0FT34V2P8": 1798298007.2901025,
       "B0GVG9VXRC": 1798234802.918154,
       "B0FFN6T968": 1798234806.1378741,
       "B0FFN6K716": 1798234809.0529878,
@@ -4387,13 +4387,13 @@
       "B0HD6Z99P6": 1798282289.2179813,
       "B0H6Q7TZZF": 1798284876.5895429,
       "B09HPRHYSS": 1797679875.0522096,
-      "150376690X": 1798234764.2582805,
-      "1503766977": 1798234767.138498,
+      "150376690X": 1798297971.5909216,
+      "1503766977": 1798297974.37892,
       "B0GSH1CW6S": 1797681806.6857488,
-      "1503733378": 1798234770.1043177,
+      "1503733378": 1798297977.4396234,
       "B0BTYDYF5Z": 1797681812.84145,
-      "B0H39FFKDC": 1798234773.1153436,
-      "B0H2MBS298": 1798234776.0452971,
+      "B0H39FFKDC": 1798297980.4690683,
+      "B0H2MBS298": 1798297983.310265,
       "B0FF1MN4XL": 1797684527.5896757,
       "B0F5HND2BR": 1797687555.907377,
       "6077483060": 1798246706.4998372,
@@ -4711,7 +4711,7 @@
       "B0HFWCK775": 1797721297.4238799,
       "B0HK35PW9S": 1797722971.006735,
       "B0D94CZWMH": 1798295914.6930614,
-      "B0CKKBVRYF": 1798234752.0459042,
+      "B0CKKBVRYF": 1798297959.3414102,
       "B0FGLJ1779": 1797722980.0514867,
       "B0GCBTHVVH": 1797724602.022987,
       "B0DYF5RFRM": 1797724605.0107152,
@@ -5305,8 +5305,8 @@
       "B0H4QKXGT7": 1797963231.3550131,
       "6071431808": 1798293676.7918181,
       "B0GYWX6FN5": 1797966768.3147762,
-      "B0DTS6N732": 1798234782.067811,
-      "607144716X": 1798234784.9742765,
+      "B0DTS6N732": 1798297989.5648115,
+      "607144716X": 1798297992.3284056,
       "B084PLF6N2": 1797969669.3054338,
       "B0CM5VV8Y5": 1798237695.3925343,
       "B074P96689": 1797969675.1109202,
@@ -5860,11 +5860,109 @@
       "B0H6PTL12F": 1798295611.7158682,
       "B0H5JY53NQ": 1798295614.7045147,
       "B0H14M1X3D": 1798295617.6599574,
-      "B0HMVZ77CB": 1798295620.6275454
+      "B0HMVZ77CB": 1798295620.6275454,
+      "B0CCDF9178": 1798297665.2955534,
+      "B0GV5MC1SB": 1798297668.1863363,
+      "B0FGJ9DB35": 1798297671.2731843,
+      "B00GMXFK3G": 1798297674.338826,
+      "B0FHHD9F17": 1798297677.3013065,
+      "B0FLXJWDRW": 1798297680.2364445,
+      "B01N7W4YLV": 1798297683.3419404,
+      "B0H5J4BJM7": 1798297686.1840456,
+      "B0H5HNK469": 1798297689.1527355,
+      "B0F335P5M6": 1798297692.1134124,
+      "B06XC7W5YK": 1798297695.222407,
+      "B06XN5BZ51": 1798297698.1426723,
+      "B06XC1MRFF": 1798297701.3560507,
+      "B09QM6XFBV": 1798297704.1502416,
+      "B09QM7VGYR": 1798297707.3042042,
+      "B09QM6NXJY": 1798297710.2444508,
+      "B0C77FHP7Y": 1798297713.292803,
+      "B0C77J8285": 1798297716.1264489,
+      "B0DFPGKJFW": 1798297719.3456147,
+      "B0F8PWCL82": 1798297722.1226516,
+      "B0C77HKBXL": 1798297725.2474177,
+      "B0F8PVSSTL": 1798297728.2648077,
+      "B0DLB74M6G": 1798297731.3224027,
+      "B0DLB6G5YC": 1798297734.2141728,
+      "B0DLBC14PT": 1798297737.2724586,
+      "B0DLB7VCKG": 1798297740.4344282,
+      "B0FRN8TH79": 1798297743.2772877,
+      "B0F7TLKWVG": 1798297745.926992,
+      "B0F42XQ44Z": 1798297748.9973311,
+      "B0FRN8SXF8": 1798297752.0925853,
+      "B0F5B67XBT": 1798297755.3951519,
+      "B0F5B21YL8": 1798297758.0826004,
+      "B0F5B1W6CH": 1798297761.193435,
+      "B0F5B4SB1B": 1798297764.0473318,
+      "B08J4J6PHK": 1798297767.5509846,
+      "B0FHVBJQYX": 1798297770.1185844,
+      "B0FHVMGTBQ": 1798297773.0701013,
+      "B0FHVJVK9M": 1798297776.3290966,
+      "B0HBVJX5V5": 1798297779.2373004,
+      "B07YXXKBZ9": 1798297782.7839634,
+      "B0D2JGBXD1": 1798297785.1805263,
+      "B0D2JFVZW7": 1798297788.3240285,
+      "B0F8YJ8QBT": 1798297791.2764833,
+      "B0F4SXXNZM": 1798297794.3077414,
+      "B0FXNQHF92": 1798297797.1835756,
+      "B0FXNRKLQ3": 1798297800.08605,
+      "B0CYT3DNP4": 1798297803.3079567,
+      "B0CYT21ZG1": 1798297806.1912115,
+      "B0CYT2PX92": 1798297809.222171,
+      "B0CYT21D6C": 1798297812.1097183,
+      "B0D53YBLMW": 1798297815.2148244,
+      "B0D53XZZWB": 1798297818.242507,
+      "B0D53XP5ZW": 1798297821.3132563,
+      "B0D53XGN9Y": 1798297824.185909,
+      "B077XNHQ3B": 1798297827.6143644,
+      "B0HJBZ2X99": 1798297830.0692687,
+      "B0HJC3JSPV": 1798297833.0761771,
+      "B0DS5Q8BJB": 1798297836.2161238,
+      "B0DS5R5MNP": 1798297839.1040683,
+      "B0DS5Q9TVX": 1798297842.0858808,
+      "B0DS5PN4QS": 1798297845.2030394,
+      "B0DS5PVKQ4": 1798297848.187739,
+      "B0DS5SSF37": 1798297851.1158473,
+      "B0CTCDB2T1": 1798297854.558952,
+      "B01AY5DYOY": 1798297857.2607586,
+      "B0CBJJB9MS": 1798297860.4994085,
+      "B0C98MRD45": 1798297863.5733018,
+      "B0H44B3NXR": 1798297866.1346445,
+      "B0H4RT1F42": 1798297869.1836987,
+      "B000EW0KHW": 1798297872.3928866,
+      "B07B3R4TS6": 1798297875.6626465,
+      "B096T6DFMK": 1798297878.1240933,
+      "B01B25NN64": 1798297881.7937446,
+      "B086N8N53M": 1798297884.7872782,
+      "B0GKM41GZZ": 1798297887.6201882,
+      "B0GKN13R2J": 1798297890.1452737,
+      "B0FMR8NLYT": 1798297893.1891613,
+      "B0H5WKT2S4": 1798297896.2321017,
+      "B0CQMZ61CX": 1798297899.1473346,
+      "B0CBW49MYP": 1798297902.239819,
+      "B0CP3CDN5P": 1798297905.1411147,
+      "B096LLDRYK": 1798297908.281266,
+      "B0153UYM5K": 1798297911.3440382,
+      "B07S1981P7": 1798297914.2915661,
+      "B0HHDYBN88": 1798297917.1790946,
+      "B0H6SCYYWG": 1798297920.1413665,
+      "B0H21TNB84": 1798297923.3325274,
+      "B0FHQF9LL5": 1798297926.4960988,
+      "B0BQFVPWML": 1798297929.4875224,
+      "B00NH11H38": 1798297932.725791,
+      "B0FXLF31Y6": 1798297935.5746813,
+      "B0FXLVLV1M": 1798297938.7074938,
+      "B0CHX6M61G": 1798297941.3877225,
+      "B091Z16DGN": 1798297944.7586515,
+      "B01N3L073H": 1798297947.4393954,
+      "B0C9VMCSCF": 1798297950.580022,
+      "B0DRLJ7XHD": 1798297953.529629,
+      "B0C4KCPTP3": 1798297956.6208017
     },
-    "cursor": 3,
-    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 17\nConsultados: 115\nPrecios leídos: 8\nNuevos analizados: 8\nAlertas enviadas: 4\nPendientes nuevos: 2423\nErrores HTTP/red: 2\nFuentes leídas: 24\nConsultas sin precio válido: 107\nOfertas elegibles: 4\nDuplicadas: 0\nEnvíos fallidos: 0",
-    "last_report_sent": 1798274918.2240098,
+    "cursor": 0,
+    "last_report": "Amazon MX Hunter\nDescubiertos nuevos: 98\nConsultados: 115\nPrecios leídos: 42\nNuevos analizados: 42\nAlertas enviadas: 5\nPendientes nuevos: 2479\nErrores HTTP/red: 0\nFuentes leídas: 24\nConsultas sin precio válido: 73\nOfertas elegibles: 5\nDuplicadas: 0\nEnvíos fallidos: 0",
+    "last_report_sent": 1798298007.7368922,
     "cooldown_until": 1797986087.1375308
   },
   "B0GX7XWK5W": {
@@ -40363,5 +40461,440 @@
     "price": 1299.99,
     "last_seen": "2026-12-26",
     "last_checked": 1798295620.6275547
+  },
+  "B0CCDF9178": {
+    "days": {
+      "2026-12-26": 999.99
+    },
+    "last_alert": null,
+    "title": "Anpro Batería Electrónica con 9 Almohadillas, Altavoz Estéreo Incorporado",
+    "price": 999.99,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297665.2955656
+  },
+  "B0GV5MC1SB": {
+    "days": {
+      "2026-12-26": 409.49
+    },
+    "last_alert": null,
+    "title": "Kit de Radio para Montar Tú Mismo de Hierro Circuito FM, Adecuado para Temporada de Graduación y Decoracion Escuela, para Proyectos DIY y Educación Stem",
+    "price": 409.49,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297668.1863441
+  },
+  "B0FGJ9DB35": {
+    "days": {
+      "2026-12-26": 8599.0
+    },
+    "last_alert": null,
+    "title": "Lenovo ThinkPad T14 Gen 2 Touch Laptop i5-11th 16GB RAM 512GB SSD(Renewed)",
+    "price": 8599.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297671.273195
+  },
+  "B00GMXFK3G": {
+    "days": {
+      "2026-12-26": 462.63
+    },
+    "last_alert": "Oferta anunciada:462.63",
+    "title": "DEWALT DWA2T40IR Juego Destornillador Impacto 40 Piezas",
+    "price": 462.63,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297674.3388386,
+    "sent": {
+      "Oferta anunciada:462.63": 1798297674.7738583
+    }
+  },
+  "B0FHHD9F17": {
+    "days": {
+      "2026-12-26": 249.99
+    },
+    "last_alert": null,
+    "title": "Hi-Spec Kit de Herramientas Compacto para Casa, Oficina y Taller, Rojo",
+    "price": 249.99,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297677.301315
+  },
+  "B0FLXJWDRW": {
+    "days": {
+      "2026-12-26": 128.0
+    },
+    "last_alert": null,
+    "title": "Organizador de Escobas, Soporte Escobas Pared Ganchos",
+    "price": 128.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297680.2364528
+  },
+  "B01N7W4YLV": {
+    "days": {
+      "2026-12-26": 179.51
+    },
+    "last_alert": null,
+    "title": "Fisher-Price Teléfono Parlanchín Juguete para Bebés 1+ Años",
+    "price": 179.51,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297683.341952
+  },
+  "B08J4J6PHK": {
+    "days": {
+      "2026-12-26": 157.41
+    },
+    "last_alert": null,
+    "title": "L'Oréal Paris Protector Solar Diario Anti-Brillo FPS50+ UV Defender, 40ml",
+    "price": 157.41,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297767.550996
+  },
+  "B0CTCDB2T1": {
+    "days": {
+      "2026-12-26": 280.48
+    },
+    "last_alert": null,
+    "title": "Feandrea Juego de 3 Mantas para Mascotas, 73 x 63 cm",
+    "price": 280.48,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297854.5589623
+  },
+  "B01AY5DYOY": {
+    "days": {
+      "2026-12-26": 92.0
+    },
+    "last_alert": null,
+    "title": "Fancy Pets Plato de Acero Inoxidable para Perro con 24 Onzas o 680 Gramos",
+    "price": 92.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297857.2607675
+  },
+  "B0CBJJB9MS": {
+    "days": {
+      "2026-12-26": 199.0
+    },
+    "last_alert": null,
+    "title": "600PCS Bolsas para desechos de mascotas 40 rollos, Desechable portátil para caminar y viajar al aire libre,bolsa de limpieza montada en el vehículo",
+    "price": 199.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297860.4994175
+  },
+  "B0C98MRD45": {
+    "days": {
+      "2026-12-26": 359.0
+    },
+    "last_alert": null,
+    "title": "Cuencos elevados para Perros, comedero para Mascotas Ajustable en Altura y ángulo. con 3 Cuencos, Alfombrilla Antideslizante, Apto para Perros pequeños y medianos, Gatos, Todo Tipo de Mascotas",
+    "price": 359.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297863.5733101
+  },
+  "B0H44B3NXR": {
+    "days": {
+      "2026-12-26": 99.0
+    },
+    "last_alert": null,
+    "title": "2 Piezas Platos para Perro, Comedero para Perro, Tazón Plegabl",
+    "price": 99.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297866.1346524
+  },
+  "B0H4RT1F42": {
+    "days": {
+      "2026-12-26": 399.0
+    },
+    "last_alert": null,
+    "title": "Cable Automotriz Calibre 12 Flexible, 6 Rollos de 5 Metros Cada Uno, Varios Colores",
+    "price": 399.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297869.1837072
+  },
+  "B000EW0KHW": {
+    "days": {
+      "2026-12-26": 733.01
+    },
+    "last_alert": null,
+    "title": "Innova Lector de Código OBD1 3145 para Ford",
+    "price": 733.01,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297872.3928952
+  },
+  "B07B3R4TS6": {
+    "days": {
+      "2026-12-26": 769.88
+    },
+    "last_alert": null,
+    "title": "NEIKO 40510A - Probador de batería de Coche | Comprobador de Carga automotriz de 100 amperios, 6 y 12 voltios, analizador CCA",
+    "price": 769.88,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297875.6626556
+  },
+  "B096T6DFMK": {
+    "days": {
+      "2026-12-26": 144.49
+    },
+    "last_alert": null,
+    "title": "Timotech Tapete para laptop multifuncional, impermeable y ultra fina, alfombrilla delgada para oficina, estudio o hogar",
+    "price": 144.49,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297878.1241012
+  },
+  "B01B25NN64": {
+    "days": {
+      "2026-12-26": 270.77
+    },
+    "last_alert": null,
+    "title": "Amazon Basics - Carpeta de archivos organizadora expandible, tamaño carta, color negro, 1 paquete",
+    "price": 270.77,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297881.793758
+  },
+  "B086N8N53M": {
+    "days": {
+      "2026-12-26": 761.26
+    },
+    "last_alert": null,
+    "title": "Amazon Basics - Grapadora resistente sin esfuerzo, 210 hojas de alta capacidad, engrapadora de oficina grande con 1000 grapas, color negro",
+    "price": 761.26,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297884.7872868
+  },
+  "B0GKM41GZZ": {
+    "days": {
+      "2026-12-26": 279.0
+    },
+    "last_alert": null,
+    "title": "Organizador de Escritorio, Juego de 6 Organizadores de Escritorio de Malla, Porta Lapices, Soporte para Clips de Papel, Soporte para Tarjetas de Visita, Ideal para Oficina, Escuela, Hogar (Rosa)",
+    "price": 279.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297887.6202
+  },
+  "B0GKN13R2J": {
+    "days": {
+      "2026-12-26": 279.0
+    },
+    "last_alert": null,
+    "title": "Organizador de Escritorio, Juego de 6 Organizadores de Escritorio de Malla, Porta Lapices, Soporte para Clips de Papel, Soporte para Tarjetas de Visita, Ideal para Oficina, Escuela, Hogar (Negro)",
+    "price": 279.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297890.1452818
+  },
+  "B0H5WKT2S4": {
+    "days": {
+      "2026-12-26": 94.05
+    },
+    "last_alert": "Oferta anunciada:94.05",
+    "title": "6PCS Solares Colgantes Fuegos Artificiales,Luces Solares Exterior Jardin",
+    "price": 94.05,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297896.232112,
+    "sent": {
+      "Oferta anunciada:94.05": 1798297897.0601828
+    }
+  },
+  "B0CQMZ61CX": {
+    "days": {
+      "2026-12-26": 259.99
+    },
+    "last_alert": null,
+    "title": "Herramientas de Jardín, Set de 3 piezas de Alta resistencia de Aluminio con Mango Antideslizante de goma suave, Herramientas Manuales de Jardinería, Regalos de jardín para Hombres y Mujeres.",
+    "price": 259.99,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297899.1473432
+  },
+  "B0CBW49MYP": {
+    "days": {
+      "2026-12-26": 579.99
+    },
+    "last_alert": null,
+    "title": "Juego de herramientas de Jardín, Herramientas de Jardinería de Acero Inoxidable con agarre Antideslizante con Bolsa de Almacenamiento, Kit de 7 Herramientas para Jardín",
+    "price": 579.99,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297902.2398274
+  },
+  "B0CP3CDN5P": {
+    "days": {
+      "2026-12-26": 209.0
+    },
+    "last_alert": null,
+    "title": "Herramientas de Jardinería 21pcs, Kit de Jardinería Manual de Acero Inoxidable y Aluminio para Jardinería, Portátil, Botella Pulverizadora, Bolsa de Almacenaje, Arrancador de Plántulas, Cepillo",
+    "price": 209.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297905.1411228
+  },
+  "B096LLDRYK": {
+    "days": {
+      "2026-12-26": 169.0
+    },
+    "last_alert": null,
+    "title": "Tijeras de Podar para Jardineria 8\" Tijera de Podar Profesionales de Acero Carbono Corte Afiladas Tijera de Jardin Ergonómicas y Ligeras, SW-8120005",
+    "price": 169.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297908.281275
+  },
+  "B0153UYM5K": {
+    "days": {
+      "2026-12-26": 22.9
+    },
+    "last_alert": null,
+    "title": "Lomas Alimento en Hojuelas para Peces Tropicales 20g, Fórmula con Vitamina C, Realza Colores y Apoya el Sistema Inmune",
+    "price": 22.9,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297911.3440464
+  },
+  "B07S1981P7": {
+    "days": {
+      "2026-12-26": 122.01
+    },
+    "last_alert": null,
+    "title": "Red Kite ALIMENTO P/Conejo 1 KG",
+    "price": 122.01,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297914.2915752
+  },
+  "B0HHDYBN88": {
+    "days": {
+      "2026-12-26": 59.0
+    },
+    "last_alert": "Oferta anunciada:59.00",
+    "title": "6PCS Kit de Pintura con Diamantes de Perlas para Navidad con Cordones, B",
+    "price": 59.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297917.1791046,
+    "sent": {
+      "Oferta anunciada:59.00": 1798297917.5865111
+    }
+  },
+  "B0H6SCYYWG": {
+    "days": {
+      "2026-12-26": 59.0
+    },
+    "last_alert": "Oferta anunciada:59.00",
+    "title": "20 Piezas Adornos Navideños de Acrílico Irrompible, Copos de Nieve Carámbanos y Gotas Cristal Colgantes para Árbol de Navidad, Decoración Invernal para Hogar y Fiestas Temáticas (En Color)",
+    "price": 59.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297920.1413798,
+    "sent": {
+      "Oferta anunciada:59.00": 1798297921.4718533
+    }
+  },
+  "B0H21TNB84": {
+    "days": {
+      "2026-12-26": 198.99
+    },
+    "last_alert": "Oferta anunciada:198.99",
+    "title": "Árbol de Navidad PVC Nevado Plegable 150Cm con Luces LED USB (Rosa Nevado)",
+    "price": 198.99,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297923.332539,
+    "sent": {
+      "Oferta anunciada:198.99": 1798297924.7981904
+    }
+  },
+  "B0FHQF9LL5": {
+    "days": {
+      "2026-12-26": 3619.0
+    },
+    "last_alert": null,
+    "title": "Xiaomi Celular Poco C85 Pantalla 6.9\" 120Hz, Batería 6000mAh(Tip), Cámara 50MP, Procesador Octa‑Core Helio G81‑Ultra, Dual SIM,Versión Global (Negro, 128, GB, GB, 6)",
+    "price": 3619.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297926.4961073
+  },
+  "B0BQFVPWML": {
+    "days": {
+      "2026-12-26": 6177.0
+    },
+    "last_alert": null,
+    "title": "Samsung Galaxy S22 8 Ram 256GB Fantasma Blanco Desbloqueado (Reacondicionado)",
+    "price": 6177.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297929.4875307
+  },
+  "B00NH11H38": {
+    "days": {
+      "2026-12-26": 139.41
+    },
+    "last_alert": null,
+    "title": "Amazon Basics - Cable Toslink de audio óptico digital para barra de sonido, TV, 1,8 metros",
+    "price": 139.41,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297932.7258
+  },
+  "B0FXLF31Y6": {
+    "days": {
+      "2026-12-26": 1899.0
+    },
+    "last_alert": null,
+    "title": "Fosi Audio IM4 Auriculares IEM Abiertos y Dinámicos HiFi con Cable (Negro)",
+    "price": 1899.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297935.5746908
+  },
+  "B0FXLVLV1M": {
+    "days": {
+      "2026-12-26": 2221.83
+    },
+    "last_alert": null,
+    "title": "Fosi Audio IM4 Auriculares IEM Abiertos Dinámicos HiFi con Cable (Plateado)",
+    "price": 2221.83,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297938.7075028
+  },
+  "B0CHX6M61G": {
+    "days": {
+      "2026-12-26": 194.0
+    },
+    "last_alert": null,
+    "title": "Kit Amplificador Instalacion Subwoofer Cable Rca Audio Auto 3800 Watts 8ga",
+    "price": 194.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297941.3877313
+  },
+  "B091Z16DGN": {
+    "days": {
+      "2026-12-26": 2066.7
+    },
+    "last_alert": null,
+    "title": "ALTO BTULTIMATE Receptor Bluetooth Estéreo",
+    "price": 2066.7,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297944.7586656
+  },
+  "B01N3L073H": {
+    "days": {
+      "2026-12-26": 56.0
+    },
+    "last_alert": null,
+    "title": "Bepanthen Pomada Protectora Contra Rozaduras, Bepanthen Bebe Previne y Alivia las Rozaduras, con Dexpantenol 5% Cutánea, 30g",
+    "price": 56.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297947.4394038
+  },
+  "B0C9VMCSCF": {
+    "days": {
+      "2026-12-26": 198.0
+    },
+    "last_alert": null,
+    "title": "Raganet, Tina Inflable para Bebé con Bomba de inflado Incluida, Bañera Plegable de PVC, Antideslizante, Alberca Azul de 85cm Largo X 45cm Ancho X 32cm Alto",
+    "price": 198.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297950.5800323
+  },
+  "B0DRLJ7XHD": {
+    "days": {
+      "2026-12-26": 799.0
+    },
+    "last_alert": null,
+    "title": "Baby Einstein Sea Dreams Soother Juguete Relajante con melodías y Luces Suaves para bebé, Sonidos del océano, conciliador del sueño, Incluye Control Remoto, a Partir de 0 Meses (Rosa)",
+    "price": 799.0,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297953.5296395
+  },
+  "B0C4KCPTP3": {
+    "days": {
+      "2026-12-26": 494.99
+    },
+    "last_alert": null,
+    "title": "Lictin 26 en 1 Kit de Aseo y Cuidado del Bebés, Kit Cortauñas para Bebé",
+    "price": 494.99,
+    "last_seen": "2026-12-26",
+    "last_checked": 1798297956.6208136
   }
 }
